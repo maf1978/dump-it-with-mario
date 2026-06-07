@@ -1,0 +1,2894 @@
+{
+  "generatedAt": "2026-06-07T21:27:04.387Z",
+  "business": {
+    "name": "Dump It With Mario",
+    "industry": "Home Services — Junk & Debris Removal",
+    "location": "Hialeah, FL",
+    "siteUrl": "https://dumpitwithmario.com"
+  },
+  "summary": {
+    "totalAKAPages": 228,
+    "authorityHubs": 6,
+    "knowledgePages": 78,
+    "answerPages": 144,
+    "locationPages": 6,
+    "corePages": 4,
+    "grandTotal": 238
+  },
+  "hubs": [
+    {
+      "hubId": 1,
+      "hubName": "Junk Removal Miami-Dade",
+      "slug": "junk-removal-miami-dade",
+      "url": "/junk-removal-miami-dade/",
+      "primaryKeyword": "junk removal miami",
+      "searchVolume": 1300,
+      "description": "Master authority hub for residential and commercial junk removal across Miami-Dade County, anchored in Hialeah with same-day options and upfront pricing.",
+      "wordCount": 4000,
+      "pageType": "authority",
+      "authorityPage": {
+        "pageId": "auth-1",
+        "title": "Junk Removal Miami-Dade | Dump It With Mario",
+        "slug": "junk-removal-miami-dade",
+        "url": "/junk-removal-miami-dade/",
+        "keyword": "junk removal miami",
+        "wordCount": 4000,
+        "pageType": "authority"
+      },
+      "knowledgePages": [
+        {
+          "pageId": "k1-1",
+          "title": "Same-Day Junk Removal in Miami-Dade",
+          "slug": "same-day-junk-removal",
+          "url": "/junk-removal-miami-dade/same-day-junk-removal/",
+          "keyword": "same day junk removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Same-Day Junk Removal in Miami-Dade in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-2",
+          "title": "Junk Removal Cost Guide for Miami-Dade",
+          "slug": "junk-removal-cost-guide",
+          "url": "/junk-removal-miami-dade/junk-removal-cost-guide/",
+          "keyword": "junk removal cost miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Junk Removal Cost Guide for Miami-Dade in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-3",
+          "title": "Miami-Dade Bulk Pickup Rules Explained",
+          "slug": "miami-dade-bulk-pickup-rules",
+          "url": "/junk-removal-miami-dade/miami-dade-bulk-pickup-rules/",
+          "keyword": "miami dade bulk pickup",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Miami-Dade Bulk Pickup Rules Explained in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-4",
+          "title": "Garage Cleanout Process and Pricing",
+          "slug": "garage-cleanout-process",
+          "url": "/junk-removal-miami-dade/garage-cleanout-process/",
+          "keyword": "garage cleanout miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Garage Cleanout Process and Pricing in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-5",
+          "title": "Eviction and Rental Property Cleanouts",
+          "slug": "eviction-rental-cleanouts",
+          "url": "/junk-removal-miami-dade/eviction-rental-cleanouts/",
+          "keyword": "eviction cleanout miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Eviction and Rental Property Cleanouts in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-6",
+          "title": "Condo and Apartment Junk Removal",
+          "slug": "condo-apartment-junk-removal",
+          "url": "/junk-removal-miami-dade/condo-apartment-junk-removal/",
+          "keyword": "condo junk removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Condo and Apartment Junk Removal in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-7",
+          "title": "Commercial Junk Removal for Businesses",
+          "slug": "commercial-junk-removal",
+          "url": "/junk-removal-miami-dade/commercial-junk-removal/",
+          "keyword": "commercial junk removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Commercial Junk Removal for Businesses in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-8",
+          "title": "Dump Trailer Rental vs Full-Service Hauling",
+          "slug": "dump-trailer-vs-full-service",
+          "url": "/junk-removal-miami-dade/dump-trailer-vs-full-service/",
+          "keyword": "dump trailer rental miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Dump Trailer Rental vs Full-Service Hauling in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-9",
+          "title": "What Items We Take and Cannot Take",
+          "slug": "items-we-take-and-cannot-take",
+          "url": "/junk-removal-miami-dade/items-we-take-and-cannot-take/",
+          "keyword": "what junk removal takes",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: What Items We Take and Cannot Take in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-10",
+          "title": "Donation vs Landfill Disposal in Miami",
+          "slug": "donation-vs-landfill-disposal",
+          "url": "/junk-removal-miami-dade/donation-vs-landfill-disposal/",
+          "keyword": "donate junk miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Donation vs Landfill Disposal in Miami in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-11",
+          "title": "Storm Debris and Hurricane Cleanup",
+          "slug": "storm-debris-hurricane-cleanup",
+          "url": "/junk-removal-miami-dade/storm-debris-hurricane-cleanup/",
+          "keyword": "storm debris removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Storm Debris and Hurricane Cleanup in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-12",
+          "title": "Property Manager and Landlord Services",
+          "slug": "property-manager-landlord-services",
+          "url": "/junk-removal-miami-dade/property-manager-landlord-services/",
+          "keyword": "landlord junk removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Property Manager and Landlord Services in Miami-Dade County"
+        },
+        {
+          "pageId": "k1-13",
+          "title": "Hoarding and Heavy Cleanout Support",
+          "slug": "hoarding-heavy-cleanout",
+          "url": "/junk-removal-miami-dade/hoarding-heavy-cleanout/",
+          "keyword": "hoarding cleanout miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Hoarding and Heavy Cleanout Support in Miami-Dade County"
+        }
+      ],
+      "answerPages": [
+        {
+          "pageId": "a1-1",
+          "question": "How much does junk removal cost in Miami?",
+          "title": "How much does junk removal cost in Miami?",
+          "slug": "how-much-junk-removal-cost-miami",
+          "url": "/junk-removal-miami-dade/how-much-junk-removal-cost-miami/",
+          "keyword": "how much junk removal cost miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a1-2",
+          "question": "What is the cheapest junk removal in Miami?",
+          "title": "What is the cheapest junk removal in Miami?",
+          "slug": "cheapest-junk-removal-miami",
+          "url": "/junk-removal-miami-dade/cheapest-junk-removal-miami/",
+          "keyword": "cheapest junk removal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a1-3",
+          "question": "Is free junk removal available in Miami?",
+          "title": "Is free junk removal available in Miami?",
+          "slug": "free-junk-removal-miami",
+          "url": "/junk-removal-miami-dade/free-junk-removal-miami/",
+          "keyword": "free junk removal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "comparison"
+        },
+        {
+          "pageId": "a1-4",
+          "question": "Who offers same-day junk removal in Hialeah?",
+          "title": "Who offers same-day junk removal in Hialeah?",
+          "slug": "same-day-junk-removal-hialeah",
+          "url": "/junk-removal-miami-dade/same-day-junk-removal-hialeah/",
+          "keyword": "same day junk removal hialeah",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a1-5",
+          "question": "What items will junk removal not take?",
+          "title": "What items will junk removal not take?",
+          "slug": "what-items-junk-removal-not-take",
+          "url": "/junk-removal-miami-dade/what-items-junk-removal-not-take/",
+          "keyword": "what junk removal won't take",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a1-6",
+          "question": "Dump trailer rental or full-service junk removal?",
+          "title": "Dump trailer rental or full-service junk removal?",
+          "slug": "dump-trailer-or-full-service",
+          "url": "/junk-removal-miami-dade/dump-trailer-or-full-service/",
+          "keyword": "dump trailer vs junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "comparison"
+        },
+        {
+          "pageId": "a1-7",
+          "question": "How do I schedule junk removal in Miami-Dade?",
+          "title": "How do I schedule junk removal in Miami-Dade?",
+          "slug": "how-to-schedule-junk-removal",
+          "url": "/junk-removal-miami-dade/how-to-schedule-junk-removal/",
+          "keyword": "schedule junk removal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a1-8",
+          "question": "Do I need to be home for junk pickup?",
+          "title": "Do I need to be home for junk pickup?",
+          "slug": "need-to-be-home-junk-pickup",
+          "url": "/junk-removal-miami-dade/need-to-be-home-junk-pickup/",
+          "keyword": "be home for junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a1-9",
+          "question": "How long does a junk removal appointment take?",
+          "title": "How long does a junk removal appointment take?",
+          "slug": "how-long-junk-removal-takes",
+          "url": "/junk-removal-miami-dade/how-long-junk-removal-takes/",
+          "keyword": "how long junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a1-10",
+          "question": "Why hire a local Hialeah junk removal crew?",
+          "title": "Why hire a local Hialeah junk removal crew?",
+          "slug": "why-hire-local-hialeah-crew",
+          "url": "/junk-removal-miami-dade/why-hire-local-hialeah-crew/",
+          "keyword": "local junk removal hialeah",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "why"
+        },
+        {
+          "pageId": "a1-11",
+          "question": "When is Miami-Dade bulk waste pickup?",
+          "title": "When is Miami-Dade bulk waste pickup?",
+          "slug": "when-miami-dade-bulk-pickup",
+          "url": "/junk-removal-miami-dade/when-miami-dade-bulk-pickup/",
+          "keyword": "when is bulk pickup miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a1-12",
+          "question": "Can junk removal handle construction debris?",
+          "title": "Can junk removal handle construction debris?",
+          "slug": "junk-removal-construction-debris",
+          "url": "/junk-removal-miami-dade/junk-removal-construction-debris/",
+          "keyword": "junk removal construction debris",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a1-13",
+          "question": "What does a quarter-truck load cost?",
+          "title": "What does a quarter-truck load cost?",
+          "slug": "quarter-truck-load-cost",
+          "url": "/junk-removal-miami-dade/quarter-truck-load-cost/",
+          "keyword": "quarter truck junk removal cost",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a1-14",
+          "question": "How do I prepare for junk removal day?",
+          "title": "How do I prepare for junk removal day?",
+          "slug": "prepare-for-junk-removal-day",
+          "url": "/junk-removal-miami-dade/prepare-for-junk-removal-day/",
+          "keyword": "prepare for junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a1-15",
+          "question": "Does junk removal recycle in Miami?",
+          "title": "Does junk removal recycle in Miami?",
+          "slug": "does-junk-removal-recycle",
+          "url": "/junk-removal-miami-dade/does-junk-removal-recycle/",
+          "keyword": "junk removal recycling miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a1-16",
+          "question": "Junk removal for HOAs and gated communities?",
+          "title": "Junk removal for HOAs and gated communities?",
+          "slug": "junk-removal-hoa-gated",
+          "url": "/junk-removal-miami-dade/junk-removal-hoa-gated/",
+          "keyword": "hoa junk removal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a1-17",
+          "question": "How to get rid of a mattress in Miami?",
+          "title": "How to get rid of a mattress in Miami?",
+          "slug": "get-rid-of-mattress-miami",
+          "url": "/junk-removal-miami-dade/get-rid-of-mattress-miami/",
+          "keyword": "mattress disposal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a1-18",
+          "question": "Office cleanout cost in Miami?",
+          "title": "Office cleanout cost in Miami?",
+          "slug": "office-cleanout-cost-miami",
+          "url": "/junk-removal-miami-dade/office-cleanout-cost-miami/",
+          "keyword": "office cleanout cost miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a1-19",
+          "question": "Junk removal near me in Miami Gardens?",
+          "title": "Junk removal near me in Miami Gardens?",
+          "slug": "junk-removal-near-me-miami-gardens",
+          "url": "/junk-removal-miami-dade/junk-removal-near-me-miami-gardens/",
+          "keyword": "junk removal near me miami gardens",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a1-20",
+          "question": "What payment methods are accepted?",
+          "title": "What payment methods are accepted?",
+          "slug": "junk-removal-payment-methods",
+          "url": "/junk-removal-miami-dade/junk-removal-payment-methods/",
+          "keyword": "junk removal payment",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a1-21",
+          "question": "Can you remove junk from upstairs?",
+          "title": "Can you remove junk from upstairs?",
+          "slug": "remove-junk-from-upstairs",
+          "url": "/junk-removal-miami-dade/remove-junk-from-upstairs/",
+          "keyword": "upstairs junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a1-22",
+          "question": "Weekend junk removal in Miami-Dade?",
+          "title": "Weekend junk removal in Miami-Dade?",
+          "slug": "weekend-junk-removal-miami",
+          "url": "/junk-removal-miami-dade/weekend-junk-removal-miami/",
+          "keyword": "weekend junk removal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a1-23",
+          "question": "How to dispose of paint and chemicals?",
+          "title": "How to dispose of paint and chemicals?",
+          "slug": "dispose-paint-chemicals-miami",
+          "url": "/junk-removal-miami-dade/dispose-paint-chemicals-miami/",
+          "keyword": "dispose paint miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a1-24",
+          "question": "Junk removal vs dumpster rental in Miami?",
+          "title": "Junk removal vs dumpster rental in Miami?",
+          "slug": "junk-removal-vs-dumpster-rental",
+          "url": "/junk-removal-miami-dade/junk-removal-vs-dumpster-rental/",
+          "keyword": "junk removal vs dumpster",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "comparison"
+        }
+      ],
+      "internalLinks": {
+        "authorityToKnowledge": [
+          "same-day-junk-removal",
+          "junk-removal-cost-guide",
+          "miami-dade-bulk-pickup-rules",
+          "garage-cleanout-process",
+          "eviction-rental-cleanouts",
+          "condo-apartment-junk-removal",
+          "commercial-junk-removal",
+          "dump-trailer-vs-full-service",
+          "items-we-take-and-cannot-take",
+          "donation-vs-landfill-disposal",
+          "storm-debris-hurricane-cleanup",
+          "property-manager-landlord-services",
+          "hoarding-heavy-cleanout"
+        ],
+        "authorityToAnswers": [
+          "how-much-junk-removal-cost-miami",
+          "cheapest-junk-removal-miami",
+          "free-junk-removal-miami",
+          "same-day-junk-removal-hialeah",
+          "what-items-junk-removal-not-take",
+          "dump-trailer-or-full-service",
+          "how-to-schedule-junk-removal",
+          "need-to-be-home-junk-pickup",
+          "how-long-junk-removal-takes",
+          "why-hire-local-hialeah-crew",
+          "when-miami-dade-bulk-pickup",
+          "junk-removal-construction-debris",
+          "quarter-truck-load-cost",
+          "prepare-for-junk-removal-day",
+          "does-junk-removal-recycle",
+          "junk-removal-hoa-gated",
+          "get-rid-of-mattress-miami",
+          "office-cleanout-cost-miami",
+          "junk-removal-near-me-miami-gardens",
+          "junk-removal-payment-methods",
+          "remove-junk-from-upstairs",
+          "weekend-junk-removal-miami",
+          "dispose-paint-chemicals-miami",
+          "junk-removal-vs-dumpster-rental"
+        ],
+        "crossHubLinks": [
+          "furniture-removal",
+          "estate-cleanouts",
+          "construction-debris-removal"
+        ]
+      }
+    },
+    {
+      "hubId": 2,
+      "hubName": "Furniture Removal",
+      "slug": "furniture-removal",
+      "url": "/furniture-removal/",
+      "primaryKeyword": "furniture removal miami",
+      "searchVolume": 90,
+      "description": "Authority hub for sofas, mattresses, office furniture, and bulky item hauling across Miami-Dade with upstairs and donation guidance.",
+      "wordCount": 4000,
+      "pageType": "authority",
+      "authorityPage": {
+        "pageId": "auth-2",
+        "title": "Furniture Removal | Dump It With Mario",
+        "slug": "furniture-removal",
+        "url": "/furniture-removal/",
+        "keyword": "furniture removal miami",
+        "wordCount": 4000,
+        "pageType": "authority"
+      },
+      "knowledgePages": [
+        {
+          "pageId": "k2-1",
+          "title": "Mattress Disposal Rules in Miami-Dade",
+          "slug": "mattress-disposal-miami-dade",
+          "url": "/furniture-removal/mattress-disposal-miami-dade/",
+          "keyword": "mattress disposal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Mattress Disposal Rules in Miami-Dade in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-2",
+          "title": "Couch and Sectional Sofa Removal",
+          "slug": "couch-sectional-removal",
+          "url": "/furniture-removal/couch-sectional-removal/",
+          "keyword": "couch removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Couch and Sectional Sofa Removal in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-3",
+          "title": "Upstairs and Apartment Furniture Hauling",
+          "slug": "upstairs-apartment-furniture",
+          "url": "/furniture-removal/upstairs-apartment-furniture/",
+          "keyword": "furniture removal upstairs",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Upstairs and Apartment Furniture Hauling in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-4",
+          "title": "Office and Warehouse Furniture Removal",
+          "slug": "office-warehouse-furniture",
+          "url": "/furniture-removal/office-warehouse-furniture/",
+          "keyword": "office furniture removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Office and Warehouse Furniture Removal in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-5",
+          "title": "Donating Furniture in Miami-Dade",
+          "slug": "donating-furniture-miami",
+          "url": "/furniture-removal/donating-furniture-miami/",
+          "keyword": "donate furniture miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Donating Furniture in Miami-Dade in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-6",
+          "title": "Bulk Furniture Pickup Limits and HOA Rules",
+          "slug": "bulk-furniture-pickup-limits",
+          "url": "/furniture-removal/bulk-furniture-pickup-limits/",
+          "keyword": "bulk furniture pickup miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Bulk Furniture Pickup Limits and HOA Rules in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-7",
+          "title": "Bed Frame and Bedroom Set Removal",
+          "slug": "bed-frame-bedroom-set-removal",
+          "url": "/furniture-removal/bed-frame-bedroom-set-removal/",
+          "keyword": "bed removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Bed Frame and Bedroom Set Removal in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-8",
+          "title": "Piano and Heavy Furniture Moving",
+          "slug": "piano-heavy-furniture",
+          "url": "/furniture-removal/piano-heavy-furniture/",
+          "keyword": "piano removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Piano and Heavy Furniture Moving in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-9",
+          "title": "Outdoor Patio Furniture Disposal",
+          "slug": "outdoor-patio-furniture",
+          "url": "/furniture-removal/outdoor-patio-furniture/",
+          "keyword": "patio furniture removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Outdoor Patio Furniture Disposal in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-10",
+          "title": "Furniture Removal Cost Factors",
+          "slug": "furniture-removal-cost-factors",
+          "url": "/furniture-removal/furniture-removal-cost-factors/",
+          "keyword": "furniture removal cost miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Furniture Removal Cost Factors in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-11",
+          "title": "Antique and Estate Furniture Handling",
+          "slug": "antique-estate-furniture",
+          "url": "/furniture-removal/antique-estate-furniture/",
+          "keyword": "estate furniture removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Antique and Estate Furniture Handling in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-12",
+          "title": "Retail and Showroom Furniture Clearouts",
+          "slug": "retail-showroom-clearouts",
+          "url": "/furniture-removal/retail-showroom-clearouts/",
+          "keyword": "showroom furniture removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Retail and Showroom Furniture Clearouts in Miami-Dade County"
+        },
+        {
+          "pageId": "k2-13",
+          "title": "Furniture Recycling and Landfill Paths",
+          "slug": "furniture-recycling-landfill",
+          "url": "/furniture-removal/furniture-recycling-landfill/",
+          "keyword": "furniture recycling miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Furniture Recycling and Landfill Paths in Miami-Dade County"
+        }
+      ],
+      "answerPages": [
+        {
+          "pageId": "a2-1",
+          "question": "How much does furniture removal cost in Miami?",
+          "title": "How much does furniture removal cost in Miami?",
+          "slug": "how-much-furniture-removal-cost",
+          "url": "/furniture-removal/how-much-furniture-removal-cost/",
+          "keyword": "furniture removal cost miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a2-2",
+          "question": "Who picks up old couches in Miami?",
+          "title": "Who picks up old couches in Miami?",
+          "slug": "who-picks-up-couches-miami",
+          "url": "/furniture-removal/who-picks-up-couches-miami/",
+          "keyword": "couch pickup miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "who"
+        },
+        {
+          "pageId": "a2-3",
+          "question": "Can I leave furniture on the curb in Miami-Dade?",
+          "title": "Can I leave furniture on the curb in Miami-Dade?",
+          "slug": "leave-furniture-curb-miami",
+          "url": "/furniture-removal/leave-furniture-curb-miami/",
+          "keyword": "curb furniture miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a2-4",
+          "question": "How to remove a sofa from a second-floor apartment?",
+          "title": "How to remove a sofa from a second-floor apartment?",
+          "slug": "remove-sofa-second-floor",
+          "url": "/furniture-removal/remove-sofa-second-floor/",
+          "keyword": "sofa removal upstairs",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a2-5",
+          "question": "Where to donate furniture in Hialeah?",
+          "title": "Where to donate furniture in Hialeah?",
+          "slug": "donate-furniture-hialeah",
+          "url": "/furniture-removal/donate-furniture-hialeah/",
+          "keyword": "donate furniture hialeah",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "where"
+        },
+        {
+          "pageId": "a2-6",
+          "question": "Does bulk pickup take mattresses in Miami?",
+          "title": "Does bulk pickup take mattresses in Miami?",
+          "slug": "bulk-pickup-mattresses-miami",
+          "url": "/furniture-removal/bulk-pickup-mattresses-miami/",
+          "keyword": "bulk pickup mattress miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a2-7",
+          "question": "Same-day furniture removal in Miami?",
+          "title": "Same-day furniture removal in Miami?",
+          "slug": "same-day-furniture-removal",
+          "url": "/furniture-removal/same-day-furniture-removal/",
+          "keyword": "same day furniture removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a2-8",
+          "question": "How many items count as one furniture load?",
+          "title": "How many items count as one furniture load?",
+          "slug": "furniture-load-size",
+          "url": "/furniture-removal/furniture-load-size/",
+          "keyword": "furniture load size",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a2-9",
+          "question": "Office furniture removal pricing?",
+          "title": "Office furniture removal pricing?",
+          "slug": "office-furniture-removal-pricing",
+          "url": "/furniture-removal/office-furniture-removal-pricing/",
+          "keyword": "office furniture removal cost",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a2-10",
+          "question": "Can you remove a sleeper sofa?",
+          "title": "Can you remove a sleeper sofa?",
+          "slug": "remove-sleeper-sofa",
+          "url": "/furniture-removal/remove-sleeper-sofa/",
+          "keyword": "sleeper sofa removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a2-11",
+          "question": "Furniture removal vs junk removal?",
+          "title": "Furniture removal vs junk removal?",
+          "slug": "furniture-vs-junk-removal",
+          "url": "/furniture-removal/furniture-vs-junk-removal/",
+          "keyword": "furniture vs junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "comparison"
+        },
+        {
+          "pageId": "a2-12",
+          "question": "How to dispose of a broken recliner?",
+          "title": "How to dispose of a broken recliner?",
+          "slug": "dispose-broken-recliner",
+          "url": "/furniture-removal/dispose-broken-recliner/",
+          "keyword": "recliner disposal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a2-13",
+          "question": "Do I need to disassemble furniture first?",
+          "title": "Do I need to disassemble furniture first?",
+          "slug": "disassemble-furniture-first",
+          "url": "/furniture-removal/disassemble-furniture-first/",
+          "keyword": "disassemble furniture removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a2-14",
+          "question": "Warehouse furniture clearout timeline?",
+          "title": "Warehouse furniture clearout timeline?",
+          "slug": "warehouse-furniture-timeline",
+          "url": "/furniture-removal/warehouse-furniture-timeline/",
+          "keyword": "warehouse furniture removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a2-15",
+          "question": "Why is furniture removal expensive?",
+          "title": "Why is furniture removal expensive?",
+          "slug": "why-furniture-removal-expensive",
+          "url": "/furniture-removal/why-furniture-removal-expensive/",
+          "keyword": "why furniture removal costly",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "why"
+        },
+        {
+          "pageId": "a2-16",
+          "question": "Furniture removal in Doral warehouses?",
+          "title": "Furniture removal in Doral warehouses?",
+          "slug": "furniture-removal-doral",
+          "url": "/furniture-removal/furniture-removal-doral/",
+          "keyword": "furniture removal doral",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "where"
+        },
+        {
+          "pageId": "a2-17",
+          "question": "Can haulers take particle board furniture?",
+          "title": "Can haulers take particle board furniture?",
+          "slug": "particle-board-furniture",
+          "url": "/furniture-removal/particle-board-furniture/",
+          "keyword": "particle board disposal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a2-18",
+          "question": "How to schedule a mattress pickup?",
+          "title": "How to schedule a mattress pickup?",
+          "slug": "schedule-mattress-pickup",
+          "url": "/furniture-removal/schedule-mattress-pickup/",
+          "keyword": "schedule mattress removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a2-19",
+          "question": "Furniture removal for move-out day?",
+          "title": "Furniture removal for move-out day?",
+          "slug": "furniture-removal-move-out",
+          "url": "/furniture-removal/furniture-removal-move-out/",
+          "keyword": "move out furniture removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a2-20",
+          "question": "What if my HOA bans curbside furniture?",
+          "title": "What if my HOA bans curbside furniture?",
+          "slug": "hoa-bans-curbside-furniture",
+          "url": "/furniture-removal/hoa-bans-curbside-furniture/",
+          "keyword": "hoa furniture removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a2-21",
+          "question": "Cheapest way to get rid of furniture?",
+          "title": "Cheapest way to get rid of furniture?",
+          "slug": "cheapest-furniture-disposal",
+          "url": "/furniture-removal/cheapest-furniture-disposal/",
+          "keyword": "cheapest furniture removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a2-22",
+          "question": "Can you remove furniture from a storage unit?",
+          "title": "Can you remove furniture from a storage unit?",
+          "slug": "furniture-from-storage-unit",
+          "url": "/furniture-removal/furniture-from-storage-unit/",
+          "keyword": "storage unit furniture removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a2-23",
+          "question": "How heavy can furniture be for one crew?",
+          "title": "How heavy can furniture be for one crew?",
+          "slug": "furniture-weight-limits",
+          "url": "/furniture-removal/furniture-weight-limits/",
+          "keyword": "heavy furniture removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a2-24",
+          "question": "Furniture removal near me in Miami Lakes?",
+          "title": "Furniture removal near me in Miami Lakes?",
+          "slug": "furniture-removal-miami-lakes",
+          "url": "/furniture-removal/furniture-removal-miami-lakes/",
+          "keyword": "furniture removal miami lakes",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        }
+      ],
+      "internalLinks": {
+        "authorityToKnowledge": [
+          "mattress-disposal-miami-dade",
+          "couch-sectional-removal",
+          "upstairs-apartment-furniture",
+          "office-warehouse-furniture",
+          "donating-furniture-miami",
+          "bulk-furniture-pickup-limits",
+          "bed-frame-bedroom-set-removal",
+          "piano-heavy-furniture",
+          "outdoor-patio-furniture",
+          "furniture-removal-cost-factors",
+          "antique-estate-furniture",
+          "retail-showroom-clearouts",
+          "furniture-recycling-landfill"
+        ],
+        "authorityToAnswers": [
+          "how-much-furniture-removal-cost",
+          "who-picks-up-couches-miami",
+          "leave-furniture-curb-miami",
+          "remove-sofa-second-floor",
+          "donate-furniture-hialeah",
+          "bulk-pickup-mattresses-miami",
+          "same-day-furniture-removal",
+          "furniture-load-size",
+          "office-furniture-removal-pricing",
+          "remove-sleeper-sofa",
+          "furniture-vs-junk-removal",
+          "dispose-broken-recliner",
+          "disassemble-furniture-first",
+          "warehouse-furniture-timeline",
+          "why-furniture-removal-expensive",
+          "furniture-removal-doral",
+          "particle-board-furniture",
+          "schedule-mattress-pickup",
+          "furniture-removal-move-out",
+          "hoa-bans-curbside-furniture",
+          "cheapest-furniture-disposal",
+          "furniture-from-storage-unit",
+          "furniture-weight-limits",
+          "furniture-removal-miami-lakes"
+        ],
+        "crossHubLinks": [
+          "junk-removal-miami-dade"
+        ]
+      }
+    },
+    {
+      "hubId": 3,
+      "hubName": "Appliance Removal",
+      "slug": "appliance-removal",
+      "url": "/appliance-removal/",
+      "primaryKeyword": "appliance removal miami",
+      "searchVolume": 10,
+      "description": "Authority hub for refrigerator, washer, dryer, stove, and water heater removal with Miami-Dade freon and recycling guidance.",
+      "wordCount": 4000,
+      "pageType": "authority",
+      "authorityPage": {
+        "pageId": "auth-3",
+        "title": "Appliance Removal | Dump It With Mario",
+        "slug": "appliance-removal",
+        "url": "/appliance-removal/",
+        "keyword": "appliance removal miami",
+        "wordCount": 4000,
+        "pageType": "authority"
+      },
+      "knowledgePages": [
+        {
+          "pageId": "k3-1",
+          "title": "Refrigerator Removal and Freon Rules",
+          "slug": "refrigerator-removal-freon",
+          "url": "/appliance-removal/refrigerator-removal-freon/",
+          "keyword": "refrigerator removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Refrigerator Removal and Freon Rules in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-2",
+          "title": "Washer and Dryer Haul Away",
+          "slug": "washer-dryer-haul-away",
+          "url": "/appliance-removal/washer-dryer-haul-away/",
+          "keyword": "washer dryer removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Washer and Dryer Haul Away in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-3",
+          "title": "Stove and Oven Disposal",
+          "slug": "stove-oven-disposal",
+          "url": "/appliance-removal/stove-oven-disposal/",
+          "keyword": "stove removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Stove and Oven Disposal in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-4",
+          "title": "Water Heater Removal and Replacement Debris",
+          "slug": "water-heater-removal",
+          "url": "/appliance-removal/water-heater-removal/",
+          "keyword": "water heater removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Water Heater Removal and Replacement Debris in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-5",
+          "title": "Commercial Appliance Removal",
+          "slug": "commercial-appliance-removal",
+          "url": "/appliance-removal/commercial-appliance-removal/",
+          "keyword": "commercial appliance removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Commercial Appliance Removal in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-6",
+          "title": "Appliance Recycling in Miami-Dade",
+          "slug": "appliance-recycling-miami-dade",
+          "url": "/appliance-removal/appliance-recycling-miami-dade/",
+          "keyword": "appliance recycling miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Appliance Recycling in Miami-Dade in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-7",
+          "title": "Built-In and Panel-Ready Appliance Removal",
+          "slug": "built-in-appliance-removal",
+          "url": "/appliance-removal/built-in-appliance-removal/",
+          "keyword": "built in appliance removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Built-In and Panel-Ready Appliance Removal in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-8",
+          "title": "Appliance Removal from Condos",
+          "slug": "appliance-removal-condos",
+          "url": "/appliance-removal/appliance-removal-condos/",
+          "keyword": "condo appliance removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Appliance Removal from Condos in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-9",
+          "title": "Scrap Metal Value for Old Appliances",
+          "slug": "scrap-metal-appliances",
+          "url": "/appliance-removal/scrap-metal-appliances/",
+          "keyword": "scrap appliance miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Scrap Metal Value for Old Appliances in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-10",
+          "title": "Appliance Removal Cost Guide",
+          "slug": "appliance-removal-cost-guide",
+          "url": "/appliance-removal/appliance-removal-cost-guide/",
+          "keyword": "appliance removal cost",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Appliance Removal Cost Guide in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-11",
+          "title": "Dishwasher and Small Appliance Pickup",
+          "slug": "dishwasher-small-appliance",
+          "url": "/appliance-removal/dishwasher-small-appliance/",
+          "keyword": "dishwasher removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Dishwasher and Small Appliance Pickup in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-12",
+          "title": "HVAC Unit and AC Condenser Removal",
+          "slug": "hvac-ac-condenser-removal",
+          "url": "/appliance-removal/hvac-ac-condenser-removal/",
+          "keyword": "ac unit removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: HVAC Unit and AC Condenser Removal in Miami-Dade County"
+        },
+        {
+          "pageId": "k3-13",
+          "title": "Landlord Appliance Turnover Services",
+          "slug": "landlord-appliance-turnover",
+          "url": "/appliance-removal/landlord-appliance-turnover/",
+          "keyword": "landlord appliance removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Landlord Appliance Turnover Services in Miami-Dade County"
+        }
+      ],
+      "answerPages": [
+        {
+          "pageId": "a3-1",
+          "question": "How much does appliance removal cost in Miami?",
+          "title": "How much does appliance removal cost in Miami?",
+          "slug": "how-much-appliance-removal-cost",
+          "url": "/appliance-removal/how-much-appliance-removal-cost/",
+          "keyword": "appliance removal cost miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a3-2",
+          "question": "Who picks up old refrigerators for free?",
+          "title": "Who picks up old refrigerators for free?",
+          "slug": "free-refrigerator-pickup",
+          "url": "/appliance-removal/free-refrigerator-pickup/",
+          "keyword": "free refrigerator pickup miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a3-3",
+          "question": "Do I need to unplug appliances before pickup?",
+          "title": "Do I need to unplug appliances before pickup?",
+          "slug": "unplug-appliances-before-pickup",
+          "url": "/appliance-removal/unplug-appliances-before-pickup/",
+          "keyword": "unplug appliance removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a3-4",
+          "question": "How to dispose of a fridge in Miami-Dade?",
+          "title": "How to dispose of a fridge in Miami-Dade?",
+          "slug": "dispose-fridge-miami-dade",
+          "url": "/appliance-removal/dispose-fridge-miami-dade/",
+          "keyword": "dispose refrigerator miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a3-5",
+          "question": "Can junk removal take a washer and dryer?",
+          "title": "Can junk removal take a washer and dryer?",
+          "slug": "take-washer-dryer",
+          "url": "/appliance-removal/take-washer-dryer/",
+          "keyword": "washer dryer junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a3-6",
+          "question": "Same-day appliance removal in Hialeah?",
+          "title": "Same-day appliance removal in Hialeah?",
+          "slug": "same-day-appliance-hialeah",
+          "url": "/appliance-removal/same-day-appliance-hialeah/",
+          "keyword": "same day appliance removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a3-7",
+          "question": "Are freon appliances extra to remove?",
+          "title": "Are freon appliances extra to remove?",
+          "slug": "freon-appliances-extra-cost",
+          "url": "/appliance-removal/freon-appliances-extra-cost/",
+          "keyword": "freon appliance removal cost",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a3-8",
+          "question": "How heavy is a refrigerator for hauling?",
+          "title": "How heavy is a refrigerator for hauling?",
+          "slug": "refrigerator-weight-hauling",
+          "url": "/appliance-removal/refrigerator-weight-hauling/",
+          "keyword": "refrigerator weight removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a3-9",
+          "question": "Appliance removal from upstairs laundry?",
+          "title": "Appliance removal from upstairs laundry?",
+          "slug": "appliance-upstairs-laundry",
+          "url": "/appliance-removal/appliance-upstairs-laundry/",
+          "keyword": "upstairs appliance removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a3-10",
+          "question": "Where do old appliances go in Miami?",
+          "title": "Where do old appliances go in Miami?",
+          "slug": "where-appliances-go-miami",
+          "url": "/appliance-removal/where-appliances-go-miami/",
+          "keyword": "appliance disposal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "where"
+        },
+        {
+          "pageId": "a3-11",
+          "question": "Can I leave appliances at the curb?",
+          "title": "Can I leave appliances at the curb?",
+          "slug": "appliances-at-curb",
+          "url": "/appliance-removal/appliances-at-curb/",
+          "keyword": "curb appliance pickup miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a3-12",
+          "question": "Restaurant equipment removal cost?",
+          "title": "Restaurant equipment removal cost?",
+          "slug": "restaurant-equipment-removal",
+          "url": "/appliance-removal/restaurant-equipment-removal/",
+          "keyword": "restaurant appliance removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a3-13",
+          "question": "How to schedule stove removal?",
+          "title": "How to schedule stove removal?",
+          "slug": "schedule-stove-removal",
+          "url": "/appliance-removal/schedule-stove-removal/",
+          "keyword": "schedule stove removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a3-14",
+          "question": "Appliance removal vs retailer haul-away?",
+          "title": "Appliance removal vs retailer haul-away?",
+          "slug": "appliance-vs-retailer-haulaway",
+          "url": "/appliance-removal/appliance-vs-retailer-haulaway/",
+          "keyword": "retailer haul away vs junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "comparison"
+        },
+        {
+          "pageId": "a3-15",
+          "question": "Why can't junk removal take certain appliances?",
+          "title": "Why can't junk removal take certain appliances?",
+          "slug": "why-cant-take-appliances",
+          "url": "/appliance-removal/why-cant-take-appliances/",
+          "keyword": "appliances junk removal won't take",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "why"
+        },
+        {
+          "pageId": "a3-16",
+          "question": "Water heater removal same day?",
+          "title": "Water heater removal same day?",
+          "slug": "water-heater-same-day",
+          "url": "/appliance-removal/water-heater-same-day/",
+          "keyword": "same day water heater removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a3-17",
+          "question": "How many appliances fit in one load?",
+          "title": "How many appliances fit in one load?",
+          "slug": "appliances-per-load",
+          "url": "/appliance-removal/appliances-per-load/",
+          "keyword": "appliance load size",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a3-18",
+          "question": "Appliance removal for property managers?",
+          "title": "Appliance removal for property managers?",
+          "slug": "appliance-property-managers",
+          "url": "/appliance-removal/appliance-property-managers/",
+          "keyword": "property manager appliance removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "who"
+        },
+        {
+          "pageId": "a3-19",
+          "question": "Microwave and small appliance disposal?",
+          "title": "Microwave and small appliance disposal?",
+          "slug": "microwave-small-appliance",
+          "url": "/appliance-removal/microwave-small-appliance/",
+          "keyword": "microwave disposal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a3-20",
+          "question": "Cheapest appliance removal in Miami?",
+          "title": "Cheapest appliance removal in Miami?",
+          "slug": "cheapest-appliance-removal",
+          "url": "/appliance-removal/cheapest-appliance-removal/",
+          "keyword": "cheapest appliance removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a3-21",
+          "question": "Do haulers recycle appliance metal?",
+          "title": "Do haulers recycle appliance metal?",
+          "slug": "haulers-recycle-appliance-metal",
+          "url": "/appliance-removal/haulers-recycle-appliance-metal/",
+          "keyword": "appliance metal recycling",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a3-22",
+          "question": "How long does appliance removal take?",
+          "title": "How long does appliance removal take?",
+          "slug": "how-long-appliance-removal",
+          "url": "/appliance-removal/how-long-appliance-removal/",
+          "keyword": "appliance removal time",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a3-23",
+          "question": "Appliance removal in Miami Gardens?",
+          "title": "Appliance removal in Miami Gardens?",
+          "slug": "appliance-removal-miami-gardens",
+          "url": "/appliance-removal/appliance-removal-miami-gardens/",
+          "keyword": "appliance removal miami gardens",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "where"
+        },
+        {
+          "pageId": "a3-24",
+          "question": "Can you remove a broken dishwasher?",
+          "title": "Can you remove a broken dishwasher?",
+          "slug": "remove-broken-dishwasher",
+          "url": "/appliance-removal/remove-broken-dishwasher/",
+          "keyword": "broken dishwasher removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        }
+      ],
+      "internalLinks": {
+        "authorityToKnowledge": [
+          "refrigerator-removal-freon",
+          "washer-dryer-haul-away",
+          "stove-oven-disposal",
+          "water-heater-removal",
+          "commercial-appliance-removal",
+          "appliance-recycling-miami-dade",
+          "built-in-appliance-removal",
+          "appliance-removal-condos",
+          "scrap-metal-appliances",
+          "appliance-removal-cost-guide",
+          "dishwasher-small-appliance",
+          "hvac-ac-condenser-removal",
+          "landlord-appliance-turnover"
+        ],
+        "authorityToAnswers": [
+          "how-much-appliance-removal-cost",
+          "free-refrigerator-pickup",
+          "unplug-appliances-before-pickup",
+          "dispose-fridge-miami-dade",
+          "take-washer-dryer",
+          "same-day-appliance-hialeah",
+          "freon-appliances-extra-cost",
+          "refrigerator-weight-hauling",
+          "appliance-upstairs-laundry",
+          "where-appliances-go-miami",
+          "appliances-at-curb",
+          "restaurant-equipment-removal",
+          "schedule-stove-removal",
+          "appliance-vs-retailer-haulaway",
+          "why-cant-take-appliances",
+          "water-heater-same-day",
+          "appliances-per-load",
+          "appliance-property-managers",
+          "microwave-small-appliance",
+          "cheapest-appliance-removal",
+          "haulers-recycle-appliance-metal",
+          "how-long-appliance-removal",
+          "appliance-removal-miami-gardens",
+          "remove-broken-dishwasher"
+        ],
+        "crossHubLinks": [
+          "junk-removal-miami-dade"
+        ]
+      }
+    },
+    {
+      "hubId": 4,
+      "hubName": "Construction Debris Removal",
+      "slug": "construction-debris-removal",
+      "url": "/construction-debris-removal/",
+      "primaryKeyword": "construction debris removal miami",
+      "searchVolume": 10,
+      "description": "Authority hub for renovation debris, drywall, tile, roofing tear-off, and jobsite cleanup across Miami-Dade with trailer rental options.",
+      "wordCount": 4000,
+      "pageType": "authority",
+      "authorityPage": {
+        "pageId": "auth-4",
+        "title": "Construction Debris Removal | Dump It With Mario",
+        "slug": "construction-debris-removal",
+        "url": "/construction-debris-removal/",
+        "keyword": "construction debris removal miami",
+        "wordCount": 4000,
+        "pageType": "authority"
+      },
+      "knowledgePages": [
+        {
+          "pageId": "k4-1",
+          "title": "Drywall and Gypsum Disposal",
+          "slug": "drywall-gypsum-disposal",
+          "url": "/construction-debris-removal/drywall-gypsum-disposal/",
+          "keyword": "drywall disposal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Drywall and Gypsum Disposal in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-2",
+          "title": "Renovation Debris Types and Handling",
+          "slug": "renovation-debris-types",
+          "url": "/construction-debris-removal/renovation-debris-types/",
+          "keyword": "renovation debris removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Renovation Debris Types and Handling in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-3",
+          "title": "Roofing Tear-Off Debris Hauling",
+          "slug": "roofing-tear-off-debris",
+          "url": "/construction-debris-removal/roofing-tear-off-debris/",
+          "keyword": "roofing debris removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Roofing Tear-Off Debris Hauling in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-4",
+          "title": "Concrete and Masonry Debris Removal",
+          "slug": "concrete-masonry-debris",
+          "url": "/construction-debris-removal/concrete-masonry-debris/",
+          "keyword": "concrete disposal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Concrete and Masonry Debris Removal in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-5",
+          "title": "Tile and Flooring Debris Cleanup",
+          "slug": "tile-flooring-debris",
+          "url": "/construction-debris-removal/tile-flooring-debris/",
+          "keyword": "tile debris removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Tile and Flooring Debris Cleanup in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-6",
+          "title": "Jobsite Dumpster vs Hauler Comparison",
+          "slug": "jobsite-dumpster-vs-hauler",
+          "url": "/construction-debris-removal/jobsite-dumpster-vs-hauler/",
+          "keyword": "dumpster vs debris removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Jobsite Dumpster vs Hauler Comparison in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-7",
+          "title": "Dump Trailer Rental for Renovations",
+          "slug": "dump-trailer-renovations",
+          "url": "/construction-debris-removal/dump-trailer-renovations/",
+          "keyword": "dump trailer renovation miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Dump Trailer Rental for Renovations in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-8",
+          "title": "Commercial Construction Debris",
+          "slug": "commercial-construction-debris",
+          "url": "/construction-debris-removal/commercial-construction-debris/",
+          "keyword": "commercial debris removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Commercial Construction Debris in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-9",
+          "title": "Bathroom and Kitchen Demo Debris",
+          "slug": "bathroom-kitchen-demo-debris",
+          "url": "/construction-debris-removal/bathroom-kitchen-demo-debris/",
+          "keyword": "kitchen demo debris",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Bathroom and Kitchen Demo Debris in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-10",
+          "title": "Construction Debris Cost Factors",
+          "slug": "construction-debris-cost",
+          "url": "/construction-debris-removal/construction-debris-cost/",
+          "keyword": "construction debris removal cost",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Construction Debris Cost Factors in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-11",
+          "title": "HOA Renovation Debris Rules",
+          "slug": "hoa-renovation-debris-rules",
+          "url": "/construction-debris-removal/hoa-renovation-debris-rules/",
+          "keyword": "hoa construction debris",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: HOA Renovation Debris Rules in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-12",
+          "title": "Cabinet and Countertop Removal Debris",
+          "slug": "cabinet-countertop-debris",
+          "url": "/construction-debris-removal/cabinet-countertop-debris/",
+          "keyword": "cabinet debris removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Cabinet and Countertop Removal Debris in Miami-Dade County"
+        },
+        {
+          "pageId": "k4-13",
+          "title": "Safe Handling of Nails and Sharp Debris",
+          "slug": "nails-sharp-debris-safety",
+          "url": "/construction-debris-removal/nails-sharp-debris-safety/",
+          "keyword": "construction debris safety",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Safe Handling of Nails and Sharp Debris in Miami-Dade County"
+        }
+      ],
+      "answerPages": [
+        {
+          "pageId": "a4-1",
+          "question": "How much does construction debris removal cost?",
+          "title": "How much does construction debris removal cost?",
+          "slug": "construction-debris-removal-cost",
+          "url": "/construction-debris-removal/construction-debris-removal-cost/",
+          "keyword": "construction debris removal cost miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a4-2",
+          "question": "Can I put drywall in regular trash in Miami?",
+          "title": "Can I put drywall in regular trash in Miami?",
+          "slug": "drywall-regular-trash-miami",
+          "url": "/construction-debris-removal/drywall-regular-trash-miami/",
+          "keyword": "drywall trash miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a4-3",
+          "question": "Dump trailer or junk removal for a remodel?",
+          "title": "Dump trailer or junk removal for a remodel?",
+          "slug": "dump-trailer-or-junk-removal-remodel",
+          "url": "/construction-debris-removal/dump-trailer-or-junk-removal-remodel/",
+          "keyword": "dump trailer remodel",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "comparison"
+        },
+        {
+          "pageId": "a4-4",
+          "question": "How fast can renovation debris be picked up?",
+          "title": "How fast can renovation debris be picked up?",
+          "slug": "fast-renovation-debris-pickup",
+          "url": "/construction-debris-removal/fast-renovation-debris-pickup/",
+          "keyword": "same day debris removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a4-5",
+          "question": "Who hauls roofing shingles in Miami?",
+          "title": "Who hauls roofing shingles in Miami?",
+          "slug": "haul-roofing-shingles-miami",
+          "url": "/construction-debris-removal/haul-roofing-shingles-miami/",
+          "keyword": "roofing shingle removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "who"
+        },
+        {
+          "pageId": "a4-6",
+          "question": "Construction debris removal in Doral?",
+          "title": "Construction debris removal in Doral?",
+          "slug": "construction-debris-doral",
+          "url": "/construction-debris-removal/construction-debris-doral/",
+          "keyword": "debris removal doral",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "where"
+        },
+        {
+          "pageId": "a4-7",
+          "question": "How to bag debris for pickup?",
+          "title": "How to bag debris for pickup?",
+          "slug": "how-to-bag-debris",
+          "url": "/construction-debris-removal/how-to-bag-debris/",
+          "keyword": "bag construction debris",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a4-8",
+          "question": "What debris cannot go to landfill?",
+          "title": "What debris cannot go to landfill?",
+          "slug": "debris-cannot-landfill",
+          "url": "/construction-debris-removal/debris-cannot-landfill/",
+          "keyword": "hazardous construction debris",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a4-9",
+          "question": "Contractor debris removal for small jobs?",
+          "title": "Contractor debris removal for small jobs?",
+          "slug": "contractor-small-job-debris",
+          "url": "/construction-debris-removal/contractor-small-job-debris/",
+          "keyword": "small job debris removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "who"
+        },
+        {
+          "pageId": "a4-10",
+          "question": "Tile removal debris weight limits?",
+          "title": "Tile removal debris weight limits?",
+          "slug": "tile-debris-weight-limits",
+          "url": "/construction-debris-removal/tile-debris-weight-limits/",
+          "keyword": "tile debris weight",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a4-11",
+          "question": "Weekend construction debris pickup?",
+          "title": "Weekend construction debris pickup?",
+          "slug": "weekend-construction-debris",
+          "url": "/construction-debris-removal/weekend-construction-debris/",
+          "keyword": "weekend debris removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a4-12",
+          "question": "Why is construction debris expensive to haul?",
+          "title": "Why is construction debris expensive to haul?",
+          "slug": "why-debris-expensive",
+          "url": "/construction-debris-removal/why-debris-expensive/",
+          "keyword": "why debris removal costly",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "why"
+        },
+        {
+          "pageId": "a4-13",
+          "question": "How many dumpsters worth is my debris?",
+          "title": "How many dumpsters worth is my debris?",
+          "slug": "dumpsters-worth-debris",
+          "url": "/construction-debris-removal/dumpsters-worth-debris/",
+          "keyword": "debris volume estimate",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a4-14",
+          "question": "Concrete disposal options in Miami-Dade?",
+          "title": "Concrete disposal options in Miami-Dade?",
+          "slug": "concrete-disposal-options",
+          "url": "/construction-debris-removal/concrete-disposal-options/",
+          "keyword": "concrete disposal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "where"
+        },
+        {
+          "pageId": "a4-15",
+          "question": "Can debris be removed from an active jobsite?",
+          "title": "Can debris be removed from an active jobsite?",
+          "slug": "debris-active-jobsite",
+          "url": "/construction-debris-removal/debris-active-jobsite/",
+          "keyword": "active jobsite debris",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a4-16",
+          "question": "Kitchen demo debris same-day haul?",
+          "title": "Kitchen demo debris same-day haul?",
+          "slug": "kitchen-demo-same-day",
+          "url": "/construction-debris-removal/kitchen-demo-same-day/",
+          "keyword": "kitchen demo debris removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a4-17",
+          "question": "HOA fines for leaving renovation debris?",
+          "title": "HOA fines for leaving renovation debris?",
+          "slug": "hoa-fines-renovation-debris",
+          "url": "/construction-debris-removal/hoa-fines-renovation-debris/",
+          "keyword": "hoa renovation debris fine",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a4-18",
+          "question": "Cheapest construction debris removal?",
+          "title": "Cheapest construction debris removal?",
+          "slug": "cheapest-construction-debris",
+          "url": "/construction-debris-removal/cheapest-construction-debris/",
+          "keyword": "cheapest debris removal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a4-19",
+          "question": "How to estimate debris load size?",
+          "title": "How to estimate debris load size?",
+          "slug": "estimate-debris-load-size",
+          "url": "/construction-debris-removal/estimate-debris-load-size/",
+          "keyword": "estimate debris load",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a4-20",
+          "question": "Debris removal after hurricane damage?",
+          "title": "Debris removal after hurricane damage?",
+          "slug": "debris-hurricane-damage",
+          "url": "/construction-debris-removal/debris-hurricane-damage/",
+          "keyword": "hurricane debris removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a4-21",
+          "question": "Can I mix yard waste with construction debris?",
+          "title": "Can I mix yard waste with construction debris?",
+          "slug": "mix-yard-construction-debris",
+          "url": "/construction-debris-removal/mix-yard-construction-debris/",
+          "keyword": "mix debris types",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a4-22",
+          "question": "Permits needed for debris dumpsters?",
+          "title": "Permits needed for debris dumpsters?",
+          "slug": "permits-debris-dumpsters",
+          "url": "/construction-debris-removal/permits-debris-dumpsters/",
+          "keyword": "debris dumpster permit miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a4-23",
+          "question": "Bathroom remodel debris timeline?",
+          "title": "Bathroom remodel debris timeline?",
+          "slug": "bathroom-remodel-debris-timeline",
+          "url": "/construction-debris-removal/bathroom-remodel-debris-timeline/",
+          "keyword": "bathroom remodel debris",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a4-24",
+          "question": "Construction debris near me in Hialeah?",
+          "title": "Construction debris near me in Hialeah?",
+          "slug": "construction-debris-near-hialeah",
+          "url": "/construction-debris-removal/construction-debris-near-hialeah/",
+          "keyword": "construction debris hialeah",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        }
+      ],
+      "internalLinks": {
+        "authorityToKnowledge": [
+          "drywall-gypsum-disposal",
+          "renovation-debris-types",
+          "roofing-tear-off-debris",
+          "concrete-masonry-debris",
+          "tile-flooring-debris",
+          "jobsite-dumpster-vs-hauler",
+          "dump-trailer-renovations",
+          "commercial-construction-debris",
+          "bathroom-kitchen-demo-debris",
+          "construction-debris-cost",
+          "hoa-renovation-debris-rules",
+          "cabinet-countertop-debris",
+          "nails-sharp-debris-safety"
+        ],
+        "authorityToAnswers": [
+          "construction-debris-removal-cost",
+          "drywall-regular-trash-miami",
+          "dump-trailer-or-junk-removal-remodel",
+          "fast-renovation-debris-pickup",
+          "haul-roofing-shingles-miami",
+          "construction-debris-doral",
+          "how-to-bag-debris",
+          "debris-cannot-landfill",
+          "contractor-small-job-debris",
+          "tile-debris-weight-limits",
+          "weekend-construction-debris",
+          "why-debris-expensive",
+          "dumpsters-worth-debris",
+          "concrete-disposal-options",
+          "debris-active-jobsite",
+          "kitchen-demo-same-day",
+          "hoa-fines-renovation-debris",
+          "cheapest-construction-debris",
+          "estimate-debris-load-size",
+          "debris-hurricane-damage",
+          "mix-yard-construction-debris",
+          "permits-debris-dumpsters",
+          "bathroom-remodel-debris-timeline",
+          "construction-debris-near-hialeah"
+        ],
+        "crossHubLinks": [
+          "junk-removal-miami-dade"
+        ]
+      }
+    },
+    {
+      "hubId": 5,
+      "hubName": "Yard Waste Removal",
+      "slug": "yard-waste-removal",
+      "url": "/yard-waste-removal/",
+      "primaryKeyword": "yard waste removal miami",
+      "searchVolume": 10,
+      "description": "Authority hub for palm fronds, storm debris, branches, green waste, and landscape cleanup across Miami-Dade County.",
+      "wordCount": 4000,
+      "pageType": "authority",
+      "authorityPage": {
+        "pageId": "auth-5",
+        "title": "Yard Waste Removal | Dump It With Mario",
+        "slug": "yard-waste-removal",
+        "url": "/yard-waste-removal/",
+        "keyword": "yard waste removal miami",
+        "wordCount": 4000,
+        "pageType": "authority"
+      },
+      "knowledgePages": [
+        {
+          "pageId": "k5-1",
+          "title": "Palm Frond Disposal in South Florida",
+          "slug": "palm-frond-disposal",
+          "url": "/yard-waste-removal/palm-frond-disposal/",
+          "keyword": "palm frond disposal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Palm Frond Disposal in South Florida in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-2",
+          "title": "Storm and Hurricane Debris Cleanup",
+          "slug": "storm-hurricane-debris",
+          "url": "/yard-waste-removal/storm-hurricane-debris/",
+          "keyword": "storm debris yard waste",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Storm and Hurricane Debris Cleanup in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-3",
+          "title": "Miami-Dade Green Waste and Bulk Limits",
+          "slug": "green-waste-bulk-limits",
+          "url": "/yard-waste-removal/green-waste-bulk-limits/",
+          "keyword": "yard waste bulk pickup miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Miami-Dade Green Waste and Bulk Limits in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-4",
+          "title": "Tree Branch and Limb Removal",
+          "slug": "tree-branch-limb-removal",
+          "url": "/yard-waste-removal/tree-branch-limb-removal/",
+          "keyword": "tree branch removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Tree Branch and Limb Removal in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-5",
+          "title": "Commercial Landscape Debris Hauling",
+          "slug": "commercial-landscape-debris",
+          "url": "/yard-waste-removal/commercial-landscape-debris/",
+          "keyword": "commercial yard waste removal",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Commercial Landscape Debris Hauling in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-6",
+          "title": "Yard Waste Bagging and Preparation",
+          "slug": "yard-waste-bagging",
+          "url": "/yard-waste-removal/yard-waste-bagging/",
+          "keyword": "bag yard waste miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Yard Waste Bagging and Preparation in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-7",
+          "title": "Pool and Patio Outdoor Cleanup",
+          "slug": "pool-patio-outdoor-cleanup",
+          "url": "/yard-waste-removal/pool-patio-outdoor-cleanup/",
+          "keyword": "outdoor junk removal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Pool and Patio Outdoor Cleanup in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-8",
+          "title": "Yard Waste Removal Cost Guide",
+          "slug": "yard-waste-cost-guide",
+          "url": "/yard-waste-removal/yard-waste-cost-guide/",
+          "keyword": "yard waste removal cost",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Yard Waste Removal Cost Guide in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-9",
+          "title": "Seasonal Yard Cleanup in Miami",
+          "slug": "seasonal-yard-cleanup",
+          "url": "/yard-waste-removal/seasonal-yard-cleanup/",
+          "keyword": "seasonal yard cleanup miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Seasonal Yard Cleanup in Miami in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-10",
+          "title": "HOA Landscape Debris Requirements",
+          "slug": "hoa-landscape-debris",
+          "url": "/yard-waste-removal/hoa-landscape-debris/",
+          "keyword": "hoa yard waste",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: HOA Landscape Debris Requirements in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-11",
+          "title": "Mulch, Soil, and Plant Debris",
+          "slug": "mulch-soil-plant-debris",
+          "url": "/yard-waste-removal/mulch-soil-plant-debris/",
+          "keyword": "mulch disposal miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Mulch, Soil, and Plant Debris in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-12",
+          "title": "Fence and Shed Demolition Debris",
+          "slug": "fence-shed-demolition",
+          "url": "/yard-waste-removal/fence-shed-demolition/",
+          "keyword": "shed demolition debris",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Fence and Shed Demolition Debris in Miami-Dade County"
+        },
+        {
+          "pageId": "k5-13",
+          "title": "Yard Waste vs Junk Mixed Loads",
+          "slug": "yard-waste-vs-junk-mixed",
+          "url": "/yard-waste-removal/yard-waste-vs-junk-mixed/",
+          "keyword": "yard waste junk mixed",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Yard Waste vs Junk Mixed Loads in Miami-Dade County"
+        }
+      ],
+      "answerPages": [
+        {
+          "pageId": "a5-1",
+          "question": "How much does yard waste removal cost in Miami?",
+          "title": "How much does yard waste removal cost in Miami?",
+          "slug": "yard-waste-removal-cost",
+          "url": "/yard-waste-removal/yard-waste-removal-cost/",
+          "keyword": "yard waste removal cost miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a5-2",
+          "question": "Does Miami-Dade pick up palm fronds?",
+          "title": "Does Miami-Dade pick up palm fronds?",
+          "slug": "miami-dade-palm-fronds",
+          "url": "/yard-waste-removal/miami-dade-palm-fronds/",
+          "keyword": "palm frond pickup miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a5-3",
+          "question": "How to get rid of storm debris fast?",
+          "title": "How to get rid of storm debris fast?",
+          "slug": "get-rid-storm-debris-fast",
+          "url": "/yard-waste-removal/get-rid-storm-debris-fast/",
+          "keyword": "storm debris removal fast",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a5-4",
+          "question": "Can I burn yard waste in Miami-Dade?",
+          "title": "Can I burn yard waste in Miami-Dade?",
+          "slug": "burn-yard-waste-miami",
+          "url": "/yard-waste-removal/burn-yard-waste-miami/",
+          "keyword": "burn yard waste miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a5-5",
+          "question": "Yard waste removal same day in Hialeah?",
+          "title": "Yard waste removal same day in Hialeah?",
+          "slug": "yard-waste-same-day-hialeah",
+          "url": "/yard-waste-removal/yard-waste-same-day-hialeah/",
+          "keyword": "same day yard waste hialeah",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a5-6",
+          "question": "How many bags of yard waste per pickup?",
+          "title": "How many bags of yard waste per pickup?",
+          "slug": "bags-yard-waste-pickup",
+          "url": "/yard-waste-removal/bags-yard-waste-pickup/",
+          "keyword": "yard waste bag limit",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a5-7",
+          "question": "Who removes fallen trees after a storm?",
+          "title": "Who removes fallen trees after a storm?",
+          "slug": "removes-fallen-trees-storm",
+          "url": "/yard-waste-removal/removes-fallen-trees-storm/",
+          "keyword": "fallen tree removal miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "who"
+        },
+        {
+          "pageId": "a5-8",
+          "question": "Yard waste vs bulk pickup difference?",
+          "title": "Yard waste vs bulk pickup difference?",
+          "slug": "yard-waste-vs-bulk-pickup",
+          "url": "/yard-waste-removal/yard-waste-vs-bulk-pickup/",
+          "keyword": "yard waste bulk pickup",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "comparison"
+        },
+        {
+          "pageId": "a5-9",
+          "question": "How to prepare branches for hauling?",
+          "title": "How to prepare branches for hauling?",
+          "slug": "prepare-branches-hauling",
+          "url": "/yard-waste-removal/prepare-branches-hauling/",
+          "keyword": "prepare branches removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a5-10",
+          "question": "Can yard waste go in a dumpster?",
+          "title": "Can yard waste go in a dumpster?",
+          "slug": "yard-waste-in-dumpster",
+          "url": "/yard-waste-removal/yard-waste-in-dumpster/",
+          "keyword": "yard waste dumpster",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a5-11",
+          "question": "Cheapest yard waste disposal Miami?",
+          "title": "Cheapest yard waste disposal Miami?",
+          "slug": "cheapest-yard-waste-disposal",
+          "url": "/yard-waste-removal/cheapest-yard-waste-disposal/",
+          "keyword": "cheapest yard waste removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a5-12",
+          "question": "Landscape company debris partnership?",
+          "title": "Landscape company debris partnership?",
+          "slug": "landscape-debris-partnership",
+          "url": "/yard-waste-removal/landscape-debris-partnership/",
+          "keyword": "landscape debris hauling",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "who"
+        },
+        {
+          "pageId": "a5-13",
+          "question": "How heavy are palm trunks to haul?",
+          "title": "How heavy are palm trunks to haul?",
+          "slug": "palm-trunk-weight",
+          "url": "/yard-waste-removal/palm-trunk-weight/",
+          "keyword": "palm trunk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a5-14",
+          "question": "Yard cleanup before home sale?",
+          "title": "Yard cleanup before home sale?",
+          "slug": "yard-cleanup-home-sale",
+          "url": "/yard-waste-removal/yard-cleanup-home-sale/",
+          "keyword": "yard cleanup home sale",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a5-15",
+          "question": "Why is yard waste pickup delayed?",
+          "title": "Why is yard waste pickup delayed?",
+          "slug": "yard-waste-pickup-delayed",
+          "url": "/yard-waste-removal/yard-waste-pickup-delayed/",
+          "keyword": "yard waste pickup delay",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "why"
+        },
+        {
+          "pageId": "a5-16",
+          "question": "Green waste recycling in Miami-Dade?",
+          "title": "Green waste recycling in Miami-Dade?",
+          "slug": "green-waste-recycling",
+          "url": "/yard-waste-removal/green-waste-recycling/",
+          "keyword": "green waste recycling miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "where"
+        },
+        {
+          "pageId": "a5-17",
+          "question": "Can you remove old fencing and posts?",
+          "title": "Can you remove old fencing and posts?",
+          "slug": "remove-old-fencing-posts",
+          "url": "/yard-waste-removal/remove-old-fencing-posts/",
+          "keyword": "fence removal yard waste",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a5-18",
+          "question": "Yard waste removal in Miami Gardens?",
+          "title": "Yard waste removal in Miami Gardens?",
+          "slug": "yard-waste-miami-gardens",
+          "url": "/yard-waste-removal/yard-waste-miami-gardens/",
+          "keyword": "yard waste miami gardens",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "where"
+        },
+        {
+          "pageId": "a5-19",
+          "question": "How long does yard cleanup take?",
+          "title": "How long does yard cleanup take?",
+          "slug": "how-long-yard-cleanup",
+          "url": "/yard-waste-removal/how-long-yard-cleanup/",
+          "keyword": "yard cleanup time",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a5-20",
+          "question": "Do I need to cut branches to size?",
+          "title": "Do I need to cut branches to size?",
+          "slug": "cut-branches-to-size",
+          "url": "/yard-waste-removal/cut-branches-to-size/",
+          "keyword": "cut branches bulk pickup",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a5-21",
+          "question": "Pool cage debris removal?",
+          "title": "Pool cage debris removal?",
+          "slug": "pool-cage-debris",
+          "url": "/yard-waste-removal/pool-cage-debris/",
+          "keyword": "pool cage debris removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a5-22",
+          "question": "Weekend yard waste hauling?",
+          "title": "Weekend yard waste hauling?",
+          "slug": "weekend-yard-waste",
+          "url": "/yard-waste-removal/weekend-yard-waste/",
+          "keyword": "weekend yard waste removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a5-23",
+          "question": "Yard waste and junk in one trip?",
+          "title": "Yard waste and junk in one trip?",
+          "slug": "yard-waste-junk-one-trip",
+          "url": "/yard-waste-removal/yard-waste-junk-one-trip/",
+          "keyword": "yard waste and junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "comparison"
+        },
+        {
+          "pageId": "a5-24",
+          "question": "Hurricane season yard prep tips?",
+          "title": "Hurricane season yard prep tips?",
+          "slug": "hurricane-season-yard-prep",
+          "url": "/yard-waste-removal/hurricane-season-yard-prep/",
+          "keyword": "hurricane yard prep miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        }
+      ],
+      "internalLinks": {
+        "authorityToKnowledge": [
+          "palm-frond-disposal",
+          "storm-hurricane-debris",
+          "green-waste-bulk-limits",
+          "tree-branch-limb-removal",
+          "commercial-landscape-debris",
+          "yard-waste-bagging",
+          "pool-patio-outdoor-cleanup",
+          "yard-waste-cost-guide",
+          "seasonal-yard-cleanup",
+          "hoa-landscape-debris",
+          "mulch-soil-plant-debris",
+          "fence-shed-demolition",
+          "yard-waste-vs-junk-mixed"
+        ],
+        "authorityToAnswers": [
+          "yard-waste-removal-cost",
+          "miami-dade-palm-fronds",
+          "get-rid-storm-debris-fast",
+          "burn-yard-waste-miami",
+          "yard-waste-same-day-hialeah",
+          "bags-yard-waste-pickup",
+          "removes-fallen-trees-storm",
+          "yard-waste-vs-bulk-pickup",
+          "prepare-branches-hauling",
+          "yard-waste-in-dumpster",
+          "cheapest-yard-waste-disposal",
+          "landscape-debris-partnership",
+          "palm-trunk-weight",
+          "yard-cleanup-home-sale",
+          "yard-waste-pickup-delayed",
+          "green-waste-recycling",
+          "remove-old-fencing-posts",
+          "yard-waste-miami-gardens",
+          "how-long-yard-cleanup",
+          "cut-branches-to-size",
+          "pool-cage-debris",
+          "weekend-yard-waste",
+          "yard-waste-junk-one-trip",
+          "hurricane-season-yard-prep"
+        ],
+        "crossHubLinks": [
+          "junk-removal-miami-dade"
+        ]
+      }
+    },
+    {
+      "hubId": 6,
+      "hubName": "Estate Cleanouts",
+      "slug": "estate-cleanouts",
+      "url": "/estate-cleanouts/",
+      "primaryKeyword": "estate cleanout miami",
+      "searchVolume": 10,
+      "description": "Authority hub for probate, foreclosure, senior downsizing, and full-property emptying with donation coordination across Miami-Dade.",
+      "wordCount": 4000,
+      "pageType": "authority",
+      "authorityPage": {
+        "pageId": "auth-6",
+        "title": "Estate Cleanouts | Dump It With Mario",
+        "slug": "estate-cleanouts",
+        "url": "/estate-cleanouts/",
+        "keyword": "estate cleanout miami",
+        "wordCount": 4000,
+        "pageType": "authority"
+      },
+      "knowledgePages": [
+        {
+          "pageId": "k6-1",
+          "title": "Probate Estate Cleanout Process",
+          "slug": "probate-estate-cleanout",
+          "url": "/estate-cleanouts/probate-estate-cleanout/",
+          "keyword": "probate estate cleanout miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Probate Estate Cleanout Process in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-2",
+          "title": "Foreclosure and REO Property Cleanouts",
+          "slug": "foreclosure-reo-cleanouts",
+          "url": "/estate-cleanouts/foreclosure-reo-cleanouts/",
+          "keyword": "foreclosure cleanout miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Foreclosure and REO Property Cleanouts in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-3",
+          "title": "Senior Downsizing and Move Management",
+          "slug": "senior-downsizing",
+          "url": "/estate-cleanouts/senior-downsizing/",
+          "keyword": "senior downsizing miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Senior Downsizing and Move Management in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-4",
+          "title": "Hoarder Estate Cleanout Approach",
+          "slug": "hoarder-estate-cleanout",
+          "url": "/estate-cleanouts/hoarder-estate-cleanout/",
+          "keyword": "hoarder cleanout miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Hoarder Estate Cleanout Approach in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-5",
+          "title": "Donation Coordination and Charitable Hauling",
+          "slug": "donation-coordination",
+          "url": "/estate-cleanouts/donation-coordination/",
+          "keyword": "estate donation miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Donation Coordination and Charitable Hauling in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-6",
+          "title": "Storage Unit and Garage Estate Clearing",
+          "slug": "storage-garage-estate",
+          "url": "/estate-cleanouts/storage-garage-estate/",
+          "keyword": "storage unit cleanout miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Storage Unit and Garage Estate Clearing in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-7",
+          "title": "Estate Cleanout Timeline and Planning",
+          "slug": "estate-cleanout-timeline",
+          "url": "/estate-cleanouts/estate-cleanout-timeline/",
+          "keyword": "estate cleanout timeline",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Estate Cleanout Timeline and Planning in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-8",
+          "title": "Multi-Room and Whole-House Emptying",
+          "slug": "multi-room-whole-house",
+          "url": "/estate-cleanouts/multi-room-whole-house/",
+          "keyword": "whole house cleanout miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Multi-Room and Whole-House Emptying in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-9",
+          "title": "Estate Cleanout Cost Factors",
+          "slug": "estate-cleanout-cost-factors",
+          "url": "/estate-cleanouts/estate-cleanout-cost-factors/",
+          "keyword": "estate cleanout cost miami",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Estate Cleanout Cost Factors in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-10",
+          "title": "Working with Realtors and Stagers",
+          "slug": "realtors-stagers-estate",
+          "url": "/estate-cleanouts/realtors-stagers-estate/",
+          "keyword": "realtor estate cleanout",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Working with Realtors and Stagers in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-11",
+          "title": "Valuables and Document Sorting",
+          "slug": "valuables-document-sorting",
+          "url": "/estate-cleanouts/valuables-document-sorting/",
+          "keyword": "estate sorting valuables",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Valuables and Document Sorting in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-12",
+          "title": "Estate Cleanouts in Condos and HOAs",
+          "slug": "estate-cleanouts-condos",
+          "url": "/estate-cleanouts/estate-cleanouts-condos/",
+          "keyword": "condo estate cleanout",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Estate Cleanouts in Condos and HOAs in Miami-Dade County"
+        },
+        {
+          "pageId": "k6-13",
+          "title": "Respectful Family Communication During Cleanouts",
+          "slug": "family-communication-cleanouts",
+          "url": "/estate-cleanouts/family-communication-cleanouts/",
+          "keyword": "family estate cleanout",
+          "wordCount": 2000,
+          "pageType": "knowledge",
+          "description": "Deep-dive: Respectful Family Communication During Cleanouts in Miami-Dade County"
+        }
+      ],
+      "answerPages": [
+        {
+          "pageId": "a6-1",
+          "question": "How much does an estate cleanout cost in Miami?",
+          "title": "How much does an estate cleanout cost in Miami?",
+          "slug": "estate-cleanout-cost-miami",
+          "url": "/estate-cleanouts/estate-cleanout-cost-miami/",
+          "keyword": "estate cleanout cost miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a6-2",
+          "question": "How long does a full estate cleanout take?",
+          "title": "How long does a full estate cleanout take?",
+          "slug": "how-long-estate-cleanout",
+          "url": "/estate-cleanouts/how-long-estate-cleanout/",
+          "keyword": "how long estate cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a6-3",
+          "question": "Who handles probate house cleanouts?",
+          "title": "Who handles probate house cleanouts?",
+          "slug": "who-handles-probate-cleanouts",
+          "url": "/estate-cleanouts/who-handles-probate-cleanouts/",
+          "keyword": "probate house cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "who"
+        },
+        {
+          "pageId": "a6-4",
+          "question": "Can items be donated during an estate cleanout?",
+          "title": "Can items be donated during an estate cleanout?",
+          "slug": "donate-during-estate-cleanout",
+          "url": "/estate-cleanouts/donate-during-estate-cleanout/",
+          "keyword": "donate estate items miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a6-5",
+          "question": "Estate cleanout vs junk removal?",
+          "title": "Estate cleanout vs junk removal?",
+          "slug": "estate-cleanout-vs-junk-removal",
+          "url": "/estate-cleanouts/estate-cleanout-vs-junk-removal/",
+          "keyword": "estate cleanout vs junk removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "comparison"
+        },
+        {
+          "pageId": "a6-6",
+          "question": "Same-week estate cleanout in Hialeah?",
+          "title": "Same-week estate cleanout in Hialeah?",
+          "slug": "same-week-estate-hialeah",
+          "url": "/estate-cleanouts/same-week-estate-hialeah/",
+          "keyword": "same week estate cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a6-7",
+          "question": "What happens to items we don't want?",
+          "title": "What happens to items we don't want?",
+          "slug": "items-we-dont-want-estate",
+          "url": "/estate-cleanouts/items-we-dont-want-estate/",
+          "keyword": "estate item disposal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a6-8",
+          "question": "How to prepare for an estate cleanout?",
+          "title": "How to prepare for an estate cleanout?",
+          "slug": "prepare-estate-cleanout",
+          "url": "/estate-cleanouts/prepare-estate-cleanout/",
+          "keyword": "prepare estate cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a6-9",
+          "question": "Foreclosure cleanout before auction?",
+          "title": "Foreclosure cleanout before auction?",
+          "slug": "foreclosure-before-auction",
+          "url": "/estate-cleanouts/foreclosure-before-auction/",
+          "keyword": "foreclosure cleanout timeline",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a6-10",
+          "question": "Senior downsizing with family out of state?",
+          "title": "Senior downsizing with family out of state?",
+          "slug": "senior-downsizing-remote-family",
+          "url": "/estate-cleanouts/senior-downsizing-remote-family/",
+          "keyword": "remote family estate cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a6-11",
+          "question": "Do I need to sort before the crew arrives?",
+          "title": "Do I need to sort before the crew arrives?",
+          "slug": "sort-before-crew-arrives",
+          "url": "/estate-cleanouts/sort-before-crew-arrives/",
+          "keyword": "sort estate before cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a6-12",
+          "question": "Estate cleanout for hoarding situations?",
+          "title": "Estate cleanout for hoarding situations?",
+          "slug": "estate-hoarding-situations",
+          "url": "/estate-cleanouts/estate-hoarding-situations/",
+          "keyword": "hoarding estate cleanout cost",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a6-13",
+          "question": "Can you empty a house in one day?",
+          "title": "Can you empty a house in one day?",
+          "slug": "empty-house-one-day",
+          "url": "/estate-cleanouts/empty-house-one-day/",
+          "keyword": "empty house one day",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "urgent"
+        },
+        {
+          "pageId": "a6-14",
+          "question": "Estate cleanout and locksmith coordination?",
+          "title": "Estate cleanout and locksmith coordination?",
+          "slug": "estate-locksmith-coordination",
+          "url": "/estate-cleanouts/estate-locksmith-coordination/",
+          "keyword": "estate cleanout access",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a6-15",
+          "question": "Why are estate cleanouts expensive?",
+          "title": "Why are estate cleanouts expensive?",
+          "slug": "why-estate-cleanouts-expensive",
+          "url": "/estate-cleanouts/why-estate-cleanouts-expensive/",
+          "keyword": "why estate cleanout costly",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "why"
+        },
+        {
+          "pageId": "a6-16",
+          "question": "Estate cleanout in Miami Gardens?",
+          "title": "Estate cleanout in Miami Gardens?",
+          "slug": "estate-cleanout-miami-gardens",
+          "url": "/estate-cleanouts/estate-cleanout-miami-gardens/",
+          "keyword": "estate cleanout miami gardens",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "where"
+        },
+        {
+          "pageId": "a6-17",
+          "question": "What rooms are included in a whole-house cleanout?",
+          "title": "What rooms are included in a whole-house cleanout?",
+          "slug": "rooms-whole-house-cleanout",
+          "url": "/estate-cleanouts/rooms-whole-house-cleanout/",
+          "keyword": "whole house cleanout rooms",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a6-18",
+          "question": "Garage and attic estate clearing?",
+          "title": "Garage and attic estate clearing?",
+          "slug": "garage-attic-estate",
+          "url": "/estate-cleanouts/garage-attic-estate/",
+          "keyword": "attic estate cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a6-19",
+          "question": "Cheapest estate cleanout options?",
+          "title": "Cheapest estate cleanout options?",
+          "slug": "cheapest-estate-cleanout",
+          "url": "/estate-cleanouts/cheapest-estate-cleanout/",
+          "keyword": "cheapest estate cleanout miami",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "cost"
+        },
+        {
+          "pageId": "a6-20",
+          "question": "Estate sale leftovers removal?",
+          "title": "Estate sale leftovers removal?",
+          "slug": "estate-sale-leftovers",
+          "url": "/estate-cleanouts/estate-sale-leftovers/",
+          "keyword": "estate sale leftover removal",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a6-21",
+          "question": "How to choose an estate cleanout company?",
+          "title": "How to choose an estate cleanout company?",
+          "slug": "choose-estate-cleanout-company",
+          "url": "/estate-cleanouts/choose-estate-cleanout-company/",
+          "keyword": "choose estate cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "how"
+        },
+        {
+          "pageId": "a6-22",
+          "question": "Payment terms for large estate jobs?",
+          "title": "Payment terms for large estate jobs?",
+          "slug": "payment-terms-estate-jobs",
+          "url": "/estate-cleanouts/payment-terms-estate-jobs/",
+          "keyword": "estate cleanout payment",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "what"
+        },
+        {
+          "pageId": "a6-23",
+          "question": "Estate cleanout for rental property inheritance?",
+          "title": "Estate cleanout for rental property inheritance?",
+          "slug": "rental-property-inheritance",
+          "url": "/estate-cleanouts/rental-property-inheritance/",
+          "keyword": "inherited rental cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "when"
+        },
+        {
+          "pageId": "a6-24",
+          "question": "Emotional support during family cleanouts?",
+          "title": "Emotional support during family cleanouts?",
+          "slug": "emotional-support-family-cleanouts",
+          "url": "/estate-cleanouts/emotional-support-family-cleanouts/",
+          "keyword": "compassionate estate cleanout",
+          "wordCount": 1000,
+          "pageType": "answer",
+          "questionType": "why"
+        }
+      ],
+      "internalLinks": {
+        "authorityToKnowledge": [
+          "probate-estate-cleanout",
+          "foreclosure-reo-cleanouts",
+          "senior-downsizing",
+          "hoarder-estate-cleanout",
+          "donation-coordination",
+          "storage-garage-estate",
+          "estate-cleanout-timeline",
+          "multi-room-whole-house",
+          "estate-cleanout-cost-factors",
+          "realtors-stagers-estate",
+          "valuables-document-sorting",
+          "estate-cleanouts-condos",
+          "family-communication-cleanouts"
+        ],
+        "authorityToAnswers": [
+          "estate-cleanout-cost-miami",
+          "how-long-estate-cleanout",
+          "who-handles-probate-cleanouts",
+          "donate-during-estate-cleanout",
+          "estate-cleanout-vs-junk-removal",
+          "same-week-estate-hialeah",
+          "items-we-dont-want-estate",
+          "prepare-estate-cleanout",
+          "foreclosure-before-auction",
+          "senior-downsizing-remote-family",
+          "sort-before-crew-arrives",
+          "estate-hoarding-situations",
+          "empty-house-one-day",
+          "estate-locksmith-coordination",
+          "why-estate-cleanouts-expensive",
+          "estate-cleanout-miami-gardens",
+          "rooms-whole-house-cleanout",
+          "garage-attic-estate",
+          "cheapest-estate-cleanout",
+          "estate-sale-leftovers",
+          "choose-estate-cleanout-company",
+          "payment-terms-estate-jobs",
+          "rental-property-inheritance",
+          "emotional-support-family-cleanouts"
+        ],
+        "crossHubLinks": [
+          "junk-removal-miami-dade"
+        ]
+      }
+    }
+  ],
+  "urlStructure": {
+    "pattern": "domain.com/[hub-slug]/[page-slug]/",
+    "authorityPattern": "domain.com/[hub-slug]/",
+    "locationPattern": "domain.com/service-area/[city-slug]/",
+    "totalUrls": 228,
+    "hierarchy": "Authority → Knowledge/Answer (parent-child)"
+  },
+  "keywordStrategy": {
+    "headKeywords": [
+      {
+        "keyword": "junk removal miami",
+        "volume": 1300,
+        "hub": "junk-removal-miami-dade"
+      },
+      {
+        "keyword": "furniture removal miami",
+        "volume": 90,
+        "hub": "furniture-removal"
+      },
+      {
+        "keyword": "appliance removal miami",
+        "volume": 10,
+        "hub": "appliance-removal"
+      },
+      {
+        "keyword": "construction debris removal miami",
+        "volume": 10,
+        "hub": "construction-debris-removal"
+      },
+      {
+        "keyword": "yard waste removal miami",
+        "volume": 10,
+        "hub": "yard-waste-removal"
+      },
+      {
+        "keyword": "estate cleanout miami",
+        "volume": 10,
+        "hub": "estate-cleanouts"
+      }
+    ],
+    "midTailCount": 78,
+    "longTailCount": 144
+  },
+  "implementationPriority": [
+    {
+      "hub": 1,
+      "slug": "junk-removal-miami-dade",
+      "reason": "Highest search volume (1,300/mo)",
+      "order": 1
+    },
+    {
+      "hub": 2,
+      "slug": "furniture-removal",
+      "reason": "Secondary volume + service alignment",
+      "order": 2
+    },
+    {
+      "hub": 6,
+      "slug": "estate-cleanouts",
+      "reason": "High ticket, weak competitor depth",
+      "order": 3
+    },
+    {
+      "hub": 4,
+      "slug": "construction-debris-removal",
+      "reason": "Contractor + trailer rental overlap",
+      "order": 4
+    },
+    {
+      "hub": 5,
+      "slug": "yard-waste-removal",
+      "reason": "Seasonal hurricane demand",
+      "order": 5
+    },
+    {
+      "hub": 3,
+      "slug": "appliance-removal",
+      "reason": "Supporting service hub",
+      "order": 6
+    }
+  ],
+  "linkingMatrix": {
+    "authorityToChildren": "Each authority links to all 13 knowledge + 24 answer pages in hub",
+    "knowledgeToAuthority": "Each knowledge page links to parent authority + 2 sibling knowledge",
+    "answerToAuthority": "Each answer links to parent authority + 2 relevant knowledge pages",
+    "locationToHubs": "Each city page links to Hub 1 + matching service authority",
+    "homeToHubs": "Home links to Hub 1 authority + top 3 answers (cost, same-day, what we take)"
+  }
+}

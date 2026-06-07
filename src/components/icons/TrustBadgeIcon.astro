@@ -1,0 +1,40 @@
+---
+interface Props {
+  type: "donate" | "recycle" | "google";
+  class?: string;
+}
+
+const { type, class: className = "h-8 w-8" } = Astro.props;
+const accent = "#f6b719";
+---
+
+<svg class={className} viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  {
+    type === "donate" && (
+      <>
+        <path d="M16 26V10" stroke={accent} stroke-width="1.6" stroke-linecap="round" />
+        <path d="M16 10c-4-4-8-1-8 3 0 3 3 5 8 9 5-4 8-6 8-9 0-4-4-7-8-3z" stroke={accent} stroke-width="1.6" stroke-linejoin="round" />
+        <path d="M10 8c1-2 3-3 6-3" stroke={accent} stroke-width="1.6" stroke-linecap="round" />
+      </>
+    )
+  }
+  {
+    type === "recycle" && (
+      <>
+        <path d="M12 10 8 18h6l-2 8" stroke={accent} stroke-width="1.6" stroke-linejoin="round" />
+        <path d="M20 10l4 8h-6l2 8" stroke={accent} stroke-width="1.6" stroke-linejoin="round" />
+        <path d="M16 6v6" stroke={accent} stroke-width="1.6" stroke-linecap="round" />
+        <path d="M13 8h6" stroke={accent} stroke-width="1.6" stroke-linecap="round" />
+      </>
+    )
+  }
+  {
+    type === "google" && (
+      <>
+        <path d="M6 16a10 10 0 1 0 20 0 10 10 0 0 0-20 0z" stroke={accent} stroke-width="1.6" />
+        <path d="M11 16.5 13.5 19 18.5 13" stroke={accent} stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M10 22h12" stroke={accent} stroke-width="1.6" stroke-linecap="round" />
+      </>
+    )
+  }
+</svg>

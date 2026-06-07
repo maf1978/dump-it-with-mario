@@ -1,0 +1,157 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import Container from "../components/ui/Container.astro";
+import Button from "../components/ui/Button.astro";
+import FinalCTA from "../components/sections/FinalCTA.astro";
+import { site } from "../data/site";
+import { getTranslations, hubPath, pathFor } from "../i18n/utils";
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  pageType: "authority" | "knowledge" | "answer";
+  hubSlug: string;
+  hubTitle: string;
+  faqSchema?: Record<string, unknown>;
+  showEnglishFallback?: boolean;
+  englishUrl?: string;
+}
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+
+const {
+  title,
+  description,
+  canonical,
+  pageType,
+  hubSlug,
+  hubTitle,
+  faqSchema,
+  showEnglishFallback = false,
+  englishUrl,
+} = Astro.props;
+
+const pageTypeLabel =
+  pageType === "authority" ? t.aka.authority : pageType === "knowledge" ? t.aka.knowledge : t.aka.answer;
+
+const schemaBlocks: Record<string, unknown>[] = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: hubTitle,
+    provider: {
+      "@type": "LocalBusiness",
+      name: site.businessName,
+      telephone: site.phoneRaw,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: site.address.street,
+        addressLocality: site.address.city,
+        addressRegion: site.address.state,
+        postalCode: site.address.zip,
+      },
+    },
+    areaServed: site.serviceArea.map((a) => a.city),
+  },
+];
+
+if (pageType === "answer" && faqSchema) {
+  schemaBlocks.push({ "@context": "https://schema.org", ...faqSchema });
+}
+---
+
+<BaseLayout title={title} description={description} canonical={canonical}>
+  <script type="application/ld+json" set:html={JSON.stringify(schemaBlocks)} />
+
+  <section class="border-b border-black/10 bg-mario-black py-14 text-white">
+    <Container>
+      <nav class="mb-4 text-xs font-black uppercase tracking-[.18em] text-mario-yellow">
+        <a class="hover:text-white" href={pathFor(locale, "home")}>{t.nav.home}</a>
+        <span class="mx-2 text-white/40">/</span>
+        {pageType !== "authority" ? (
+          <>
+            <a class="hover:text-white" href={hubPath(locale, hubSlug)}>{hubTitle}</a>
+            <span class="mx-2 text-white/40">/</span>
+            <span class="text-white/70">{pageTypeLabel}</span>
+          </>
+        ) : (
+          <span class="text-white/70">{hubTitle}</span>
+        )}
+      </nav>
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p class="text-xs font-black uppercase tracking-[.2em] text-mario-yellow">{pageTypeLabel}</p>
+        </div>
+        <Button href={`tel:${site.phoneRaw}`} size="md">{t.cta.callPhone} {site.phone}</Button>
+      </div>
+    </Container>
+  </section>
+
+  {showEnglishFallback && (
+    <div class="border-b border-mario-yellow/40 bg-mario-paper py-4">
+      <Container>
+        <p class="text-sm text-black/75">
+          {t.aka.englishFallback}{" "}
+          {englishUrl && (
+            <a class="font-bold text-mario-gold underline" href={englishUrl}>{t.aka.viewEnglish}</a>
+          )}
+        </p>
+      </Container>
+    </div>
+  )}
+
+  <article class="prose-aka bg-white py-14">
+    <Container>
+      <div class="aka-content mx-auto max-w-3xl">
+        <slot />
+      </div>
+    </Container>
+  </article>
+
+  <FinalCTA headline={t.aka.needQuote} subheadline={t.aka.needQuoteSub} />
+</BaseLayout>
+
+<style is:global>
+  .aka-content h1 {
+    font-family: var(--font-display, inherit);
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+  }
+  .aka-content h2 {
+    font-size: 1.25rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+  }
+  .aka-content h3 {
+    font-size: 1rem;
+    font-weight: 800;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+  .aka-content p,
+  .aka-content li {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: rgba(0, 0, 0, 0.78);
+  }
+  .aka-content ul,
+  .aka-content ol {
+    margin: 1rem 0;
+    padding-left: 1.25rem;
+  }
+  .aka-content a {
+    color: #c9920a;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+  .aka-content strong {
+    color: #050608;
+  }
+</style>

@@ -1,0 +1,95 @@
+---
+import Navbar from "../components/layout/Navbar.astro";
+import Footer from "../components/layout/Footer.astro";
+import MobileCTABar from "../components/layout/MobileCTABar.astro";
+import NetlifyFormDetect from "../components/ui/NetlifyFormDetect.astro";
+import { site } from "../data/site";
+import { switchLocalePath } from "../i18n/utils";
+import "../styles/global.css";
+
+const locale = Astro.locals.locale ?? "en";
+const alternateHref = switchLocalePath(Astro.url.pathname);
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  name: site.businessName,
+  url: site.url,
+  telephone: site.phoneRaw,
+  email: site.email,
+  image: `${site.url}/mario-truck-hero.png`,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: site.address.street,
+    addressLocality: site.address.city,
+    addressRegion: site.address.state,
+    postalCode: site.address.zip,
+    addressCountry: "US",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: site.geo.lat,
+    longitude: site.geo.lng,
+  },
+  areaServed: site.serviceArea.map((a) => ({
+    "@type": "City",
+    name: `${a.city}, FL`,
+  })),
+  openingHoursSpecification: Object.entries(site.hours).map(([day, hours]) => ({
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: day.charAt(0).toUpperCase() + day.slice(1),
+    description: hours,
+  })),
+  priceRange: "$$",
+  knowsLanguage: ["en", "es"],
+};
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonical = Astro.url.href,
+  noindex = false,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang={locale === "en" ? "es" : "en"} href={`${site.url}${alternateHref}`} />
+    <link rel="alternate" hreflang="x-default" href={`${site.url}/`} />
+    {noindex && <meta name="robots" content="noindex,nofollow" />}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={locale === "es" ? "es_US" : "en_US"} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={site.businessName} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <script type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
+  </head>
+  <body>
+    <NetlifyFormDetect />
+    <Navbar />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+    <MobileCTABar />
+  </body>
+</html>

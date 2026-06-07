@@ -1,0 +1,102 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../ui/PageHero.astro";
+import SectionHeading from "../ui/SectionHeading.astro";
+import Container from "../ui/Container.astro";
+import Button from "../ui/Button.astro";
+import FinalCTA from "../sections/FinalCTA.astro";
+import { site } from "../../data/site";
+import { locations } from "../../data/locations";
+import { getTranslations, serviceAreaCityPath } from "../../i18n/utils";
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+---
+
+<BaseLayout title={t.serviceArea.title} description={t.serviceArea.description}>
+  <PageHero
+    variant="image"
+    backgroundImage="/mario-truck-hero.png"
+    eyebrow={t.serviceArea.eyebrow}
+    title={t.serviceArea.heroTitle}
+    highlight={t.serviceArea.heroHighlight}
+    description={t.serviceArea.heroDescription}
+  >
+    <Button href={`tel:${site.phoneRaw}`} size="lg">{t.serviceArea.checkAvailability}</Button>
+  </PageHero>
+
+  <section class="bg-white py-16">
+    <Container>
+      <SectionHeading heading={t.serviceArea.citiesHeading} subheading={t.serviceArea.citiesSubheading} />
+      <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          locations.map((location) => (
+            <a
+              class="group border border-black/10 bg-mario-paper p-6 transition hover:border-mario-yellow hover:bg-white"
+              href={serviceAreaCityPath(locale, location.slug)}
+            >
+              <p class="text-xs font-black uppercase tracking-[.18em] text-mario-gold">{t.serviceArea.cityEyebrow}</p>
+              <h2 class="mt-2 font-display text-3xl uppercase group-hover:text-mario-gold">{location.city}</h2>
+              <p class="mt-3 text-sm leading-6 text-black/65">{location.intro}</p>
+              <div class="mt-5 flex flex-wrap gap-2">
+                {
+                  location.zipCodes.slice(0, 4).map((zip) => (
+                    <span class="rounded-sm bg-white px-2 py-1 text-xs font-black text-mario-black ring-1 ring-black/10">
+                      {zip}
+                    </span>
+                  ))
+                }
+                {
+                  location.zipCodes.length > 4 && (
+                    <span class="rounded-sm px-2 py-1 text-xs font-black text-black/45">
+                      +{location.zipCodes.length - 4} {t.serviceArea.moreZips}
+                    </span>
+                  )
+                }
+              </div>
+              <div class="mt-5 border-t border-black/10 pt-4">
+                <p class="text-xs font-black uppercase tracking-[.14em] text-mario-yellow">
+                  {location.primaryKeyword}
+                </p>
+                <p class="mt-1 text-sm font-semibold text-black/70">
+                  {location.primaryVolume.toLocaleString()} {t.serviceArea.searchesPerMonth} · {location.competition} {t.serviceArea.competition}
+                </p>
+              </div>
+              <p class="mt-4 text-sm font-black uppercase text-mario-black group-hover:text-mario-gold">
+                {t.serviceArea.viewCity} {location.city} {t.serviceArea.cityPageSuffix}
+              </p>
+            </a>
+          ))
+        }
+      </div>
+    </Container>
+  </section>
+
+  <section class="border-y border-black/10 bg-mario-black py-16 text-white">
+    <Container>
+      <div class="grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-start">
+        <SectionHeading light heading={t.serviceArea.keywordsHeading} subheading={t.serviceArea.keywordsSubheading} />
+        <div class="grid gap-3">
+          {
+            [
+              { kw: "junk removal miami", vol: 1300 },
+              { kw: "junk removal hialeah", vol: 210 },
+              { kw: "furniture removal miami", vol: 90 },
+              { kw: "free junk removal miami", vol: 70 },
+              { kw: "junk removal miami gardens", vol: 50 },
+              { kw: "junk removal doral", vol: 20 },
+              { kw: "debris removal miami", vol: 20 },
+            ].map((item) => (
+              <div class="flex items-center justify-between gap-4 border border-white/10 bg-white/[.04] px-5 py-4">
+                <span class="text-sm font-semibold text-white/85">{item.kw}</span>
+                <span class="shrink-0 font-black text-mario-yellow">{item.vol}/mo</span>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <FinalCTA headline={t.serviceArea.ctaHeadline} subheadline={t.serviceArea.ctaSubheadline} />
+</BaseLayout>

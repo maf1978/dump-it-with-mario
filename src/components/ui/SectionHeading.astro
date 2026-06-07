@@ -1,0 +1,33 @@
+---
+interface Props {
+  eyebrow?: string;
+  heading: string;
+  subheading?: string;
+  align?: "left" | "center";
+  light?: boolean;
+}
+
+const { eyebrow, heading, subheading, align = "left", light = false } = Astro.props;
+const alignClass = align === "center" ? "text-center mx-auto" : "text-left";
+const textClass = light ? "text-white" : "text-mario-black";
+const subClass = light ? "text-white/75" : "text-black/70";
+---
+
+<div class={`max-w-3xl ${alignClass}`}>
+  {
+    eyebrow && (
+      <p class="mb-4 inline-flex rounded-sm border border-mario-yellow/70 px-3 py-1 text-xs font-black uppercase tracking-[.22em] text-mario-yellow">
+        {eyebrow}
+      </p>
+    )
+  }
+  <h2 class={`font-display text-4xl uppercase display-tight sm:text-5xl ${textClass}`}>
+    {heading}
+  </h2>
+  <div class={`mt-3 h-1 w-16 bg-mario-yellow ${align === "center" ? "mx-auto" : ""}`} />
+  {
+    subheading && (
+      <p class={`mt-5 text-lg leading-8 ${subClass}`}>{subheading}</p>
+    )
+  }
+</div>

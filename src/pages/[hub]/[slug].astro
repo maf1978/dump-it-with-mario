@@ -1,0 +1,49 @@
+---
+import { getCollection, render } from "astro:content";
+import AKALayout from "../../layouts/AKALayout.astro";
+import { getHub } from "../../data/hubs";
+
+export async function getStaticPaths() {
+  const entries = await getCollection("aka", ({ id, data }) => {
+    if (!id.includes("/")) return false;
+    const leaf = id.split("/").pop() ?? "";
+    if (leaf === "index.md" || leaf === "index") return false;
+    return data.pageType !== "authority";
+  });
+
+  return entries.map((entry) => {
+    const [hub, leaf] = entry.id.split("/");
+    const slug = leaf.replace(/\.md$/, "");
+    return { params: { hub, slug } };
+  });
+}
+
+const { hub, slug } = Astro.params;
+const hubMeta = getHub(hub!);
+
+if (!hubMeta) {
+  return Astro.redirect("/404");
+}
+
+const entry = (await getCollection("aka")).find(
+  (e) => e.id === `${hub}/${slug}.md` || e.id === `${hub}/${slug}`
+);
+
+if (!entry) {
+  return Astro.redirect("/404");
+}
+
+const { Content } = await render(entry);
+---
+
+<AKALayout
+  title={entry.data.title}
+  description={entry.data.metaDescription}
+  canonical={entry.data.canonical}
+  pageType={entry.data.pageType}
+  hubSlug={hub!}
+  hubTitle={hubMeta.title}
+  faqSchema={entry.data.faqSchema}
+>
+  <Content />
+</AKALayout>

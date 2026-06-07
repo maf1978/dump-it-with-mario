@@ -1,0 +1,80 @@
+{
+  "phase": "complete",
+  "scout": {
+    "status": "complete",
+    "completedAt": "2026-06-07T21:27:04.390Z"
+  },
+  "planner": {
+    "status": "complete",
+    "completedAt": "2026-06-07T21:27:04.390Z"
+  },
+  "writers": [
+    {
+      "hubId": 1,
+      "slug": "junk-removal-miami-dade",
+      "status": "complete",
+      "authority": true,
+      "knowledge": 13,
+      "answers": 24,
+      "linkQA": true
+    },
+    {
+      "hubId": 2,
+      "slug": "furniture-removal",
+      "status": "complete",
+      "authority": true,
+      "knowledge": 13,
+      "answers": 24,
+      "linkQA": true
+    },
+    {
+      "hubId": 3,
+      "slug": "appliance-removal",
+      "status": "complete",
+      "authority": true,
+      "knowledge": 13,
+      "answers": 24,
+      "linkQA": true
+    },
+    {
+      "hubId": 4,
+      "slug": "construction-debris-removal",
+      "status": "complete",
+      "authority": true,
+      "knowledge": 13,
+      "answers": 24,
+      "linkQA": true
+    },
+    {
+      "hubId": 5,
+      "slug": "yard-waste-removal",
+      "status": "complete",
+      "authority": true,
+      "knowledge": 13,
+      "answers": 24,
+      "linkQA": true
+    },
+    {
+      "hubId": 6,
+      "slug": "estate-cleanouts",
+      "status": "complete",
+      "authority": true,
+      "knowledge": 13,
+      "answers": 24,
+      "linkQA": true
+    }
+  ],
+  "astroIntegration": {
+    "status": "complete",
+    "completedAt": "2026-06-07T21:29:07.000Z",
+    "pagesBuilt": 239,
+    "sitemap": true,
+    "collections": "src/content/aka",
+    "routes": ["/[hub]/", "/[hub]/[slug]/"]
+  },
+  "coreLocationCopy": {
+    "status": "complete",
+    "completedAt": "2026-06-07T21:29:07.000Z",
+    "pages": ["home", "about", "contact", "services", "service-area x6"]
+  }
+}

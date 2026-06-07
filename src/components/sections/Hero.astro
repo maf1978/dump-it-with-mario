@@ -1,0 +1,57 @@
+---
+import Button from "../ui/Button.astro";
+import CheckIcon from "../icons/CheckIcon.astro";
+import { site } from "../../data/site";
+import { getTranslations, pathFor } from "../../i18n/utils";
+
+interface Props {
+  eyebrow?: string;
+  headline: string;
+  highlight: string;
+  subheadline: string;
+}
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+
+const {
+  eyebrow = t.home.eyebrow,
+  headline,
+  highlight,
+  subheadline,
+} = Astro.props;
+---
+
+<section class="hero-bg min-h-[610px] bg-mario-black text-white">
+  <div class="mx-auto flex min-h-[610px] max-w-7xl items-center px-5 py-16 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="mb-4 inline-flex rounded-sm border border-mario-yellow/70 px-3 py-1 text-xs font-black uppercase tracking-[.22em] text-mario-yellow">
+        {eyebrow}
+      </p>
+      <h1 class="display-tight font-display text-6xl uppercase sm:text-7xl lg:text-8xl">
+        {headline}<br />
+        <span class="text-mario-yellow">{highlight}</span>
+      </h1>
+      <p class="mt-6 max-w-xl text-xl font-semibold text-white/88">{subheadline}</p>
+
+      <div class="mt-8 flex flex-wrap gap-5 text-sm font-black uppercase text-white">
+        {
+          t.hero.badges.map((badge) => (
+            <span class="flex items-center gap-2">
+              <CheckIcon /> {badge}
+            </span>
+          ))
+        }
+      </div>
+
+      <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+        <Button href={`tel:${site.phoneRaw}`} size="lg">
+          {t.hero.bookQuote}
+        </Button>
+        <Button href={pathFor(locale, "services")} variant="outline" size="lg">
+          {t.hero.viewServices}
+        </Button>
+      </div>
+    </div>
+  </div>
+</section>

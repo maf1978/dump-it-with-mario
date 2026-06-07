@@ -1,0 +1,13 @@
+---
+/** Hidden form so Netlify detects the contact form at build time (required for Astro static builds). */
+---
+
+<form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="contact" />
+  <input name="bot-field" />
+  <input name="name" />
+  <input name="phone" />
+  <input name="email" />
+  <input name="service" />
+  <textarea name="message"></textarea>
+</form>

@@ -1,0 +1,73 @@
+{
+  "businessName": "Dump It With Mario",
+  "legalName": "Dump It With Mario",
+  "industry": "Home Services — Junk & Debris Removal",
+  "location": "Hialeah, FL",
+  "serviceRadius": "Miami-Dade County — Hialeah, Miami, Miami Gardens, Doral, Miami Lakes, Opa-locka",
+  "primaryService": "Junk Removal",
+  "secondaryServices": [
+    "Furniture Removal",
+    "Appliance Removal",
+    "Construction Debris Removal",
+    "Yard Waste Removal",
+    "Trailer Rental",
+    "Estate Cleanouts"
+  ],
+  "targetAudience": "Homeowners 30–65, landlords, property managers, contractors, and estate executors in west Miami-Dade who need fast, upfront-priced hauling without franchise markups",
+  "painPoints": [
+    "Garage or spare room overflowing with furniture, boxes, and old appliances they cannot move alone",
+    "Rental property turnovers and eviction cleanouts with tight deadlines before new tenants arrive",
+    "Renovation debris piling up on driveways, jobsites, or HOA communities with strict bulk-pickup rules",
+    "Storm debris, palm fronds, and yard waste exceeding Miami-Dade bulk collection limits",
+    "Estate and senior downsizing situations requiring respectful, full-property emptying"
+  ],
+  "brandVoice": "Direct, local, no-nonsense. Upfront pricing before loading. Hialeah crew pride. Bilingual-friendly for west Miami-Dade households.",
+  "uniqueValueProposition": "Hialeah-based owner-operator with upfront quotes, same-day options when routes allow, full-service hauling plus dump trailer rental, and transparent Miami-Dade disposal guidance — not a national franchise call center.",
+  "phone": "(786) 521-2324",
+  "phoneRaw": "+17865212324",
+  "email": "hello@dumpitwithmario.com",
+  "address": {
+    "street": "2307 W 60th St",
+    "city": "Hialeah",
+    "state": "FL",
+    "zip": "33012"
+  },
+  "hours": {
+    "monday": "7:00 AM – 7:00 PM",
+    "tuesday": "7:00 AM – 7:00 PM",
+    "wednesday": "7:00 AM – 7:00 PM",
+    "thursday": "7:00 AM – 7:00 PM",
+    "friday": "7:00 AM – 7:00 PM",
+    "saturday": "8:00 AM – 5:00 PM",
+    "sunday": "By appointment"
+  },
+  "trustSignals": {
+    "yearsInBusiness": "Owner-operated Hialeah crew",
+    "clientsServed": "Residential and commercial across Miami-Dade",
+    "certifications": [],
+    "awards": [],
+    "flags": {
+      "flLicenseNumber": "TBD — confirm before publishing licensed claims",
+      "googleReviewCount": 0,
+      "gbpUrl": "",
+      "socialUrlsEmpty": true
+    }
+  },
+  "siteUrl": "https://dumpitwithmario.com",
+  "serviceCities": [
+    { "city": "Hialeah", "slug": "hialeah" },
+    { "city": "Miami", "slug": "miami" },
+    { "city": "Miami Gardens", "slug": "miami-gardens" },
+    { "city": "Doral", "slug": "doral" },
+    { "city": "Miami Lakes", "slug": "miami-lakes" },
+    { "city": "Opa-locka", "slug": "opa-locka" }
+  ],
+  "variables": {
+    "BUSINESS_NAME": "Dump It With Mario",
+    "PHONE": "(786) 521-2324",
+    "EMAIL": "hello@dumpitwithmario.com",
+    "LOCATION": "Hialeah, FL",
+    "SERVICE_AREA": "Miami-Dade County",
+    "ADDRESS": "2307 W 60th St, Hialeah, FL 33012"
+  }
+}

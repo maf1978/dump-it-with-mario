@@ -1,0 +1,43 @@
+---
+import { services } from "../../data/site";
+import { serviceToHub } from "../../data/hubs";
+import { hubPath } from "../../i18n/utils";
+import ServiceIcon from "../icons/ServiceIcon.astro";
+
+interface Props {
+  compact?: boolean;
+  linkToHubs?: boolean;
+}
+
+const locale = Astro.locals.locale ?? "en";
+const { compact = false, linkToHubs = false } = Astro.props;
+---
+
+<section id="services" class="border-b border-black/10 bg-white">
+  <div class:list={[
+    "mx-auto grid max-w-7xl grid-cols-1 divide-y divide-black/10 px-5 sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:px-8",
+    compact ? "lg:grid-cols-3" : "lg:grid-cols-6",
+  ]}>
+    {
+      services.map((service) => {
+        const href = linkToHubs ? hubPath(locale, serviceToHub[service.slug]) : undefined;
+        const Tag = href ? "a" : "article";
+        return (
+          <Tag
+            class:list={[
+              "block px-4 py-8 text-center",
+              href && "transition hover:bg-mario-paper",
+            ]}
+            {...(href ? { href } : {})}
+          >
+            <div class="mx-auto mb-4 grid h-14 w-14 place-items-center">
+              <ServiceIcon slug={service.slug} class="h-12 w-12" />
+            </div>
+            <h2 class="text-sm font-black uppercase">{service.title}</h2>
+            <p class="mt-2 text-sm leading-6 text-black/70">{service.shortDescription}</p>
+          </Tag>
+        );
+      })
+    }
+  </div>
+</section>

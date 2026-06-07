@@ -1,0 +1,18 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import LocationPage from "../../components/sections/LocationPage.astro";
+import { locations } from "../../data/locations";
+
+export function getStaticPaths() {
+  return locations.map((location) => ({
+    params: { slug: location.slug },
+    props: { location },
+  }));
+}
+
+const { location } = Astro.props;
+---
+
+<BaseLayout title={location.metaTitle} description={location.metaDescription}>
+  <LocationPage location={location} />
+</BaseLayout>

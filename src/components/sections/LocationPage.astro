@@ -1,0 +1,177 @@
+---
+import PageHero from "../ui/PageHero.astro";
+import SectionHeading from "../ui/SectionHeading.astro";
+import Container from "../ui/Container.astro";
+import Button from "../ui/Button.astro";
+import ServiceIcon from "../icons/ServiceIcon.astro";
+import FinalCTA from "./FinalCTA.astro";
+import type { ServiceLocation } from "../../data/locations";
+import { site, services } from "../../data/site";
+import { locations } from "../../data/locations";
+import { serviceToHub } from "../../data/hubs";
+import { getLocalizedLocationCopy } from "../../data/locations-i18n";
+import { getTranslations, hubPath, pathFor, serviceAreaCityPath } from "../../i18n/utils";
+
+interface Props {
+  location: ServiceLocation;
+}
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+const { location } = Astro.props;
+const esCopy = getLocalizedLocationCopy(location.slug, locale);
+
+const heroTitle = esCopy?.heroTitle ?? location.heroTitle;
+const heroHighlight = esCopy?.heroHighlight ?? location.heroHighlight;
+const intro = esCopy?.intro ?? location.intro;
+
+const otherCities = locations.filter((item) => item.slug !== location.slug);
+const faqs = t.location.faqs(location.city, location.zipCodes.join(", "));
+---
+
+<PageHero
+  variant="image"
+  backgroundImage="/mario-truck-hero.png"
+  eyebrow={`${location.county} ${locale === "es" ? "zona de servicio" : "service area"}`}
+  title={heroTitle}
+  highlight={heroHighlight}
+  description={intro}
+>
+  <Button href={`tel:${site.phoneRaw}`} size="lg">
+    {t.cta.callPhone} {site.phone}
+  </Button>
+</PageHero>
+
+<section class="border-b border-black/10 bg-white py-14">
+  <Container>
+    <div class="grid gap-10 lg:grid-cols-[1.1fr_.9fr]">
+      <div>
+        <SectionHeading
+          heading={`${t.location.whatWeHaul} ${location.city}`}
+          subheading={t.location.whatWeHaulSub}
+        />
+        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+          {
+            services.map((service) => (
+              <a
+                class="flex items-start gap-4 border border-black/10 bg-mario-paper p-4 transition hover:border-mario-gold"
+                href={hubPath(locale, serviceToHub[service.slug])}
+              >
+                <ServiceIcon slug={service.slug} class="h-10 w-10 shrink-0" />
+                <div>
+                  <h3 class="text-sm font-black uppercase">{service.title}</h3>
+                  <p class="mt-1 text-sm leading-6 text-black/65">{service.shortDescription}</p>
+                </div>
+              </a>
+            ))
+          }
+        </div>
+        <p class="mt-6 text-sm text-black/65">
+          {locale === "es" ? "Empiece con nuestra" : "Start with our"}{" "}
+          <a class="font-bold text-mario-gold underline" href={pathFor(locale, "guides")}>
+            {t.location.hubGuideLink}
+          </a>{" "}
+          {t.location.hubGuideText}
+        </p>
+      </div>
+
+      <aside class="border border-black/10 bg-mario-black p-6 text-white lg:p-8">
+        <p class="text-xs font-black uppercase tracking-[.2em] text-mario-yellow">{t.location.primaryKeyword}</p>
+        <p class="mt-3 font-display text-3xl uppercase">{location.primaryKeyword}</p>
+        <p class="mt-2 text-sm text-white/70">
+          ~{location.primaryVolume.toLocaleString()} {t.location.perMonth} · {location.competition}
+        </p>
+        <div class="mt-6 border-t border-white/10 pt-6">
+          <p class="text-xs font-black uppercase tracking-[.18em] text-mario-yellow">{t.location.relatedSearches}</p>
+          <ul class="mt-4 space-y-2">
+            {
+              location.keywords.slice(1).map((item) => (
+                <li class="flex items-center justify-between gap-3 text-sm text-white/75">
+                  <span>{item.keyword}</span>
+                  <span class="shrink-0 font-black text-mario-yellow">{item.volume}{t.location.perMonth}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </Container>
+</section>
+
+<section class="bg-mario-paper py-14">
+  <Container>
+    <SectionHeading
+      heading={`${location.city} ${t.location.zipHeading}`}
+      subheading={`${t.location.zipSubheading} ${location.city}.`}
+    />
+    <div class="mt-8 flex flex-wrap gap-3">
+      {
+        location.zipCodes.map((zip) => (
+          <span class="rounded-md border border-black/10 bg-white px-4 py-2 text-sm font-black text-mario-black">
+            {zip}
+          </span>
+        ))
+      }
+    </div>
+    <div class="mt-10">
+      <p class="text-xs font-black uppercase tracking-[.18em] text-mario-gold">{t.location.neighborhoods}</p>
+      <div class="mt-4 flex flex-wrap gap-2">
+        {
+          location.neighborhoods.map((area) => (
+            <span class="rounded-sm bg-mario-black px-3 py-2 text-xs font-bold uppercase tracking-[.12em] text-white/85">
+              {area}
+            </span>
+          ))
+        }
+      </div>
+    </div>
+  </Container>
+</section>
+
+<section class="bg-white py-14">
+  <Container>
+    <SectionHeading
+      heading={`${location.city} ${t.location.faqHeading}`}
+      subheading={t.location.faqSubheading}
+    />
+    <div class="mt-10 space-y-4">
+      {
+        faqs.map((faq) => (
+          <details class="group rounded-md border border-black/10 bg-mario-paper p-5 [&_summary::-webkit-details-marker]:hidden">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 font-black uppercase">
+              <span>{faq.question}</span>
+              <span class="text-2xl text-mario-yellow transition group-open:rotate-45">+</span>
+            </summary>
+            <p class="mt-4 text-sm leading-7 text-black/70">{faq.answer}</p>
+          </details>
+        ))
+      }
+    </div>
+  </Container>
+</section>
+
+<section class="border-y border-black/10 bg-mario-black py-14 text-white">
+  <Container>
+    <SectionHeading light heading={t.location.moreAreas} subheading={t.location.moreAreasSub} />
+    <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        otherCities.map((city) => (
+          <a
+            class="border border-white/10 bg-white/[.04] p-5 transition hover:border-mario-yellow"
+            href={serviceAreaCityPath(locale, city.slug)}
+          >
+            <p class="text-xs font-black uppercase tracking-[.16em] text-mario-yellow">{city.primaryKeyword}</p>
+            <p class="mt-2 font-display text-2xl uppercase">{city.city}</p>
+            <p class="mt-2 text-sm text-white/65">{city.primaryVolume}/mo · {city.competition}</p>
+          </a>
+        ))
+      }
+    </div>
+  </Container>
+</section>
+
+<FinalCTA
+  headline={`${t.location.ctaHeadline} ${location.city}?`}
+  subheadline={`${t.location.ctaSubheadline} ${location.city}, FL.`}
+/>

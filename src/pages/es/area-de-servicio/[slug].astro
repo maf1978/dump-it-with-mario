@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import LocationPage from "../../../components/sections/LocationPage.astro";
+import { locations } from "../../../data/locations";
+import { getLocalizedLocationCopy } from "../../../data/locations-i18n";
+
+export function getStaticPaths() {
+  return locations.map((location) => ({
+    params: { slug: location.slug },
+    props: { location },
+  }));
+}
+
+const { location } = Astro.props;
+const esCopy = getLocalizedLocationCopy(location.slug, "es");
+---
+
+<BaseLayout
+  title={esCopy?.metaTitle ?? location.metaTitle}
+  description={esCopy?.metaDescription ?? location.metaDescription}
+>
+  <LocationPage location={location} />
+</BaseLayout>

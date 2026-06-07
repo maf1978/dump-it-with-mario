@@ -1,0 +1,26 @@
+{
+  "name": "dump-it-with-mario",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "postinstall": "node scripts/patch-accessibility-imports.mjs",
+    "aka:plan": "node scripts/aka-plan.mjs",
+    "aka:write": "node scripts/aka-write.mjs --all",
+    "aka:link": "node scripts/aka-link.mjs --all",
+    "aka:sync": "node scripts/aka-sync-content.mjs",
+    "aka:spanish": "node scripts/aka-spanish-authority.mjs",
+    "aka:build": "npm run aka:plan && npm run aka:write && npm run aka:link && npm run aka:sync"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.3",
+    "@astrojs/tailwind": "^6.0.2",
+    "aria-query": "^5.3.2",
+    "astro": "^5.9.2",
+    "axobject-query": "^4.1.0",
+    "tailwindcss": "^3.4.17"
+  }
+}

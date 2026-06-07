@@ -1,0 +1,82 @@
+---
+import { site, services } from "../../data/site";
+import { locations } from "../../data/locations";
+import { serviceToHub } from "../../data/hubs";
+import { getTranslations, hubPath, pathFor, serviceAreaCityPath } from "../../i18n/utils";
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-white/10 bg-mario-black text-white">
+  <div class="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <p class="font-display text-2xl uppercase">Dump It</p>
+        <p class="text-xs font-bold uppercase tracking-[.24em] text-mario-yellow">With Mario</p>
+        <p class="mt-4 max-w-xs text-sm leading-7 text-white/70">{site.tagline}</p>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-black uppercase tracking-[.18em] text-mario-yellow">{t.footer.services}</h3>
+        <ul class="mt-4 space-y-2 text-sm text-white/75">
+          {
+            services.map((service) => (
+              <li>
+                <a class="hover:text-mario-yellow" href={hubPath(locale, serviceToHub[service.slug])}>
+                  {service.title}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-black uppercase tracking-[.18em] text-mario-yellow">{t.footer.serviceArea}</h3>
+        <ul class="mt-4 space-y-2 text-sm text-white/75">
+          {
+            locations.map((area) => (
+              <li>
+                <a class="hover:text-mario-yellow" href={serviceAreaCityPath(locale, area.slug)}>
+                  {area.city}, {site.address.state}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-black uppercase tracking-[.18em] text-mario-yellow">{t.footer.contact}</h3>
+        <ul class="mt-4 space-y-3 text-sm text-white/75">
+          <li>
+            <a class="font-black text-white hover:text-mario-yellow" href={`tel:${site.phoneRaw}`}>
+              {site.phone}
+            </a>
+          </li>
+          <li>
+            <a class="hover:text-mario-yellow" href={`mailto:${site.email}`}>
+              {site.email}
+            </a>
+          </li>
+          <li>
+            {site.address.street}<br />
+            {site.address.city}, {site.address.state} {site.address.zip}
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-12 flex flex-col gap-4 border-t border-white/10 pt-8 text-sm text-white/55 md:flex-row md:items-center md:justify-between">
+      <p>© {year} {site.legalName}. {t.footer.rights}</p>
+      <div class="flex flex-wrap gap-5 uppercase tracking-[.12em]">
+        <a class="hover:text-mario-yellow" href={pathFor(locale, "about")}>{t.nav.about}</a>
+        <a class="hover:text-mario-yellow" href={pathFor(locale, "guides")}>{t.footer.guides}</a>
+        <a class="hover:text-mario-yellow" href={pathFor(locale, "contact")}>{t.nav.contact}</a>
+        <a class="hover:text-mario-yellow" href={pathFor(locale, "serviceArea")}>{t.nav.serviceArea}</a>
+      </div>
+    </div>
+  </div>
+</footer>

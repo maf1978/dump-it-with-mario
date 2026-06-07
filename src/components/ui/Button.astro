@@ -1,0 +1,46 @@
+---
+interface Props {
+  href?: string;
+  variant?: "primary" | "outline" | "ghost";
+  size?: "sm" | "md" | "lg";
+  type?: "button" | "submit";
+  class?: string;
+}
+
+const {
+  href,
+  variant = "primary",
+  size = "md",
+  type = "button",
+  class: className = "",
+} = Astro.props;
+
+const variants = {
+  primary:
+    "bg-mario-yellow text-mario-black shadow-glow hover:bg-white",
+  outline:
+    "border border-white/30 text-white hover:border-mario-yellow hover:text-mario-yellow",
+  ghost:
+    "border border-black/20 bg-white text-mario-black hover:border-mario-yellow hover:text-mario-yellow",
+};
+
+const sizes = {
+  sm: "px-5 py-3 text-sm",
+  md: "px-6 py-3.5 text-sm",
+  lg: "px-7 py-4 text-base",
+};
+
+const classes = `inline-flex items-center justify-center rounded-md font-black uppercase transition ${variants[variant]} ${sizes[size]} ${className}`;
+---
+
+{
+  href ? (
+    <a href={href} class={classes}>
+      <slot />
+    </a>
+  ) : (
+    <button type={type} class={classes}>
+      <slot />
+    </button>
+  )
+}

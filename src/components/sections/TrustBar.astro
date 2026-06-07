@@ -1,0 +1,19 @@
+---
+import { getTranslations } from "../../i18n/utils";
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+---
+
+<section class="border-b border-black/10 bg-mario-black text-white">
+  <div class="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-white/10 px-5 lg:grid-cols-4 lg:px-8">
+    {
+      t.trustBar.map((badge) => (
+        <div class="px-4 py-6 text-center sm:py-7">
+          <p class="text-xs font-black uppercase tracking-[.2em] text-mario-yellow">{badge.label}</p>
+          <p class="mt-2 text-sm font-semibold text-white/80">{badge.value}</p>
+        </div>
+      ))
+    }
+  </div>
+</section>

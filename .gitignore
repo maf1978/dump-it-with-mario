@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+
+# astro
+.astro/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# logs & cache
+*.log
+.npm-cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# local netlify
+.netlify/

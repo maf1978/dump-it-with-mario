@@ -1,0 +1,32 @@
+---
+import { site } from "../../data/site";
+import { getTranslations, pathFor } from "../../i18n/utils";
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+---
+
+<div class="fixed inset-x-0 bottom-0 z-50 border-t border-black/10 bg-white shadow-glow md:hidden">
+  <div class="grid grid-cols-2 divide-x divide-black/10">
+    <a
+      class="flex items-center justify-center gap-2 py-4 text-sm font-black uppercase text-mario-black"
+      href={`tel:${site.phoneRaw}`}
+    >
+      {t.cta.callNow}
+    </a>
+    <a
+      class="flex items-center justify-center gap-2 bg-mario-yellow py-4 text-sm font-black uppercase text-mario-black"
+      href={pathFor(locale, "contact")}
+    >
+      {t.cta.freeQuote}
+    </a>
+  </div>
+</div>
+
+<style is:global>
+  @media (max-width: 767px) {
+    body {
+      padding-bottom: 56px;
+    }
+  }
+</style>

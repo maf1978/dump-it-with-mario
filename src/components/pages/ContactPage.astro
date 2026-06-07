@@ -1,0 +1,83 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../ui/PageHero.astro";
+import Container from "../ui/Container.astro";
+import LeadForm from "../sections/LeadForm.astro";
+import { site } from "../../data/site";
+import { getTranslations } from "../../i18n/utils";
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+
+const contactCards = [
+  { label: t.contact.phone, value: site.phone, href: `tel:${site.phoneRaw}` },
+  { label: t.contact.email, value: site.email, href: `mailto:${site.email}` },
+  {
+    label: t.contact.address,
+    value: `${site.address.street}, ${site.address.city}, ${site.address.state} ${site.address.zip}`,
+  },
+];
+---
+
+<BaseLayout title={t.contact.title} description={t.contact.description}>
+  <PageHero
+    variant="image"
+    eyebrow={t.contact.eyebrow}
+    title={t.contact.heroTitle}
+    highlight={t.contact.heroHighlight}
+    description={t.contact.heroDescription}
+  />
+
+  <section class="bg-mario-paper py-16">
+    <Container>
+      <div class="grid gap-10 lg:grid-cols-[.95fr_1.05fr] lg:items-start">
+        <div>
+          <div class="grid gap-4">
+            {
+              contactCards.map((card) => (
+                <div class="border border-black/10 bg-white p-5">
+                  <p class="text-xs font-black uppercase tracking-[.18em] text-mario-gold">{card.label}</p>
+                  {
+                    card.href ? (
+                      <a class="mt-2 block text-lg font-black text-mario-black hover:text-mario-gold" href={card.href}>
+                        {card.value}
+                      </a>
+                    ) : (
+                      <p class="mt-2 text-lg font-black text-mario-black">{card.value}</p>
+                    )
+                  }
+                </div>
+              ))
+            }
+          </div>
+
+          <div class="mt-6 border border-black/10 bg-mario-black p-6 text-white">
+            <p class="text-xs font-black uppercase tracking-[.18em] text-mario-yellow">{t.contact.hours}</p>
+            <ul class="mt-4 space-y-2 text-sm text-white/75">
+              {
+                Object.entries(site.hours).map(([day, hours]) => (
+                  <li class="flex justify-between gap-4 border-b border-white/10 pb-2 capitalize">
+                    <span>{day}</span>
+                    <span class="font-semibold text-white">{hours}</span>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+
+          <div class="mt-6 aspect-[16/10] overflow-hidden rounded-md border border-black/10">
+            <iframe
+              title="Dump It With Mario — Hialeah, FL"
+              class="h-full w-full"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(`${site.address.street}, ${site.address.city}, ${site.address.state} ${site.address.zip}`)}&z=14&output=embed`}
+            />
+          </div>
+        </div>
+
+        <LeadForm />
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

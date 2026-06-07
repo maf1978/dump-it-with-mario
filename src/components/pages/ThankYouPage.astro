@@ -1,0 +1,29 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Container from "../ui/Container.astro";
+import Button from "../ui/Button.astro";
+import { site } from "../../data/site";
+import { getTranslations, pathFor } from "../../i18n/utils";
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+---
+
+<BaseLayout title={t.thankYou.title} description={t.thankYou.description} noindex={true}>
+  <section class="bg-mario-paper py-24">
+    <Container>
+      <div class="mx-auto max-w-xl text-center">
+        <p class="text-xs font-black uppercase tracking-[.2em] text-mario-gold">{t.thankYou.eyebrow}</p>
+        <h1 class="mt-4 font-display text-5xl uppercase">{t.thankYou.heading}</h1>
+        <p class="mt-6 text-base leading-8 text-black/72">{t.thankYou.body}</p>
+        <p class="mt-4 text-base leading-8 text-black/72">
+          {t.thankYou.faster} <a class="font-black text-mario-gold" href={`tel:${site.phoneRaw}`}>{site.phone}</a>.
+        </p>
+        <div class="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
+          <Button href={`tel:${site.phoneRaw}`} size="lg">{t.cta.callNow}</Button>
+          <Button href={pathFor(locale, "home")} variant="outline" size="lg">{t.cta.backHome}</Button>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

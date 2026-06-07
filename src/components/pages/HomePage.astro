@@ -1,0 +1,55 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Hero from "../sections/Hero.astro";
+import TrustBar from "../sections/TrustBar.astro";
+import ServicesGrid from "../sections/ServicesGrid.astro";
+import Process from "../sections/Process.astro";
+import FinalCTA from "../sections/FinalCTA.astro";
+import Container from "../ui/Container.astro";
+import { getTranslations, hubPath } from "../../i18n/utils";
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+const hub = "junk-removal-miami-dade";
+---
+
+<BaseLayout title={t.home.title} description={t.home.description}>
+  <Hero
+    eyebrow={t.home.eyebrow}
+    headline={t.home.headline}
+    highlight={t.home.highlight}
+    subheadline={t.home.subheadline}
+  />
+  <TrustBar />
+  <ServicesGrid linkToHubs />
+  <section class="border-b border-black/10 bg-mario-paper py-12">
+    <Container>
+      <p class="text-xs font-black uppercase tracking-[.2em] text-mario-gold">{t.home.guidesEyebrow}</p>
+      <h2 class="mt-3 font-display text-3xl uppercase">{t.home.guidesHeading}</h2>
+      <ul class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        {
+          t.home.guides.map((item) => (
+            <li>
+              <a
+                class="inline-flex border border-black/10 bg-white px-4 py-3 text-sm font-bold hover:border-mario-gold"
+                href={`${hubPath(locale, hub)}${item.slug}/`}
+              >
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+        <li>
+          <a
+            class="inline-flex border border-mario-black bg-mario-black px-4 py-3 text-sm font-bold text-white hover:bg-mario-gold hover:text-mario-black"
+            href={hubPath(locale, hub)}
+          >
+            {t.home.fullGuide}
+          </a>
+        </li>
+      </ul>
+    </Container>
+  </section>
+  <Process />
+  <FinalCTA />
+</BaseLayout>

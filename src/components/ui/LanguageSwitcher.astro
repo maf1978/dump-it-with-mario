@@ -1,0 +1,17 @@
+---
+import { getTranslations } from "../../i18n/utils";
+import { switchLocalePath } from "../../i18n/utils";
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+const alternate = switchLocalePath(Astro.url.pathname);
+---
+
+<a
+  class="rounded-md border border-white/25 px-3 py-2 text-xs font-black uppercase tracking-[.12em] text-white transition hover:border-mario-yellow hover:text-mario-yellow"
+  href={alternate}
+  hreflang={locale === "en" ? "es" : "en"}
+  lang={locale === "en" ? "es" : "en"}
+>
+  {t.altLangLabel}
+</a>

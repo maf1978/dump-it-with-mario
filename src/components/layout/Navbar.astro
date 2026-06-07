@@ -1,0 +1,109 @@
+---
+import { site } from "../../data/site";
+import { getTranslations, pathFor } from "../../i18n/utils";
+import LanguageSwitcher from "../ui/LanguageSwitcher.astro";
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+const currentPath = Astro.url.pathname;
+
+const mainNav = [
+  { label: t.nav.home, href: pathFor(locale, "home") },
+  { label: t.nav.about, href: pathFor(locale, "about") },
+  { label: t.nav.services, href: pathFor(locale, "services") },
+  { label: t.nav.guides, href: pathFor(locale, "guides") },
+  { label: t.nav.serviceArea, href: pathFor(locale, "serviceArea") },
+  { label: t.nav.contact, href: pathFor(locale, "contact") },
+];
+---
+
+<header class="sticky top-0 z-50 border-b border-white/10 bg-mario-black text-white">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-5 px-5 py-4 lg:px-8">
+    <a href={pathFor(locale, "home")} class="flex items-center gap-3" aria-label={`${site.businessName} home`}>
+      <span class="grid h-12 w-12 place-items-center rounded-md border-2 border-mario-yellow bg-white text-2xl font-black text-mario-black">
+        DM
+      </span>
+      <span class="leading-none">
+        <span class="block font-display text-2xl uppercase tracking-normal">Dump It</span>
+        <span class="block text-xs font-bold uppercase tracking-[.24em] text-mario-yellow">With Mario</span>
+      </span>
+    </a>
+
+    <nav class="hidden items-center gap-7 text-sm font-extrabold uppercase text-white/86 lg:flex" aria-label="Main">
+      {
+        mainNav.map((item) => {
+          const isActive =
+            item.href === pathFor(locale, "home")
+              ? currentPath === item.href || currentPath === item.href.replace(/\/$/, "")
+              : item.href.startsWith("/#")
+                ? false
+                : currentPath === item.href || currentPath.startsWith(item.href);
+          return (
+            <a
+              class:list={[
+                "transition hover:text-mario-yellow",
+                isActive && "border-b-2 border-mario-yellow pb-1 text-mario-yellow",
+              ]}
+              href={item.href}
+            >
+              {item.label}
+            </a>
+          );
+        })
+      }
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <LanguageSwitcher />
+      <a
+        class="hidden font-black text-white hover:text-mario-yellow sm:inline-flex"
+        href={`tel:${site.phoneRaw}`}
+      >
+        {site.phone}
+      </a>
+      <a
+        class="rounded-md bg-mario-yellow px-5 py-3 text-sm font-black uppercase text-mario-black transition hover:bg-white"
+        href={`tel:${site.phoneRaw}`}
+      >
+        {t.cta.bookNow}
+      </a>
+      <button
+        id="mobile-menu-toggle"
+        class="grid h-11 w-11 place-items-center rounded-md border border-white/20 lg:hidden"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <span class="sr-only">Menu</span>
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="hidden border-t border-white/10 lg:hidden">
+    <nav class="mx-auto flex max-w-7xl flex-col gap-1 px-5 py-4 text-sm font-extrabold uppercase" aria-label="Mobile">
+      {
+        mainNav.map((item) => (
+          <a class="rounded-md px-3 py-3 hover:bg-white/5 hover:text-mario-yellow" href={item.href}>
+            {item.label}
+          </a>
+        ))
+      }
+      <a class="mt-2 rounded-md bg-mario-yellow px-3 py-3 text-center text-mario-black" href={`tel:${site.phoneRaw}`}>
+        {t.cta.callPhone} {site.phone}
+      </a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById("mobile-menu-toggle");
+  const menu = document.getElementById("mobile-menu");
+
+  toggle?.addEventListener("click", () => {
+    const isOpen = !menu?.classList.contains("hidden");
+    menu?.classList.toggle("hidden");
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+  });
+</script>

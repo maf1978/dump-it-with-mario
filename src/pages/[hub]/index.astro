@@ -1,0 +1,90 @@
+---
+import { getCollection, render } from "astro:content";
+import AKALayout from "../../layouts/AKALayout.astro";
+import { getHub, hubs } from "../../data/hubs";
+import { hubPath } from "../../i18n/utils";
+
+const locale = Astro.locals.locale ?? "en";
+
+export async function getStaticPaths() {
+  return hubs.map((hub) => ({ params: { hub: hub.slug } }));
+}
+
+const { hub } = Astro.params;
+const hubMeta = getHub(hub!);
+
+if (!hubMeta) {
+  return Astro.redirect("/404");
+}
+
+const allEntries = await getCollection("aka");
+const entry = allEntries.find(
+  (e) =>
+    e.id === `${hub}/index.md` ||
+    e.id === `${hub}/index` ||
+    (e.data.pageType === "authority" && e.id.startsWith(`${hub}/`))
+);
+
+if (!entry || entry.data.pageType !== "authority") {
+  return Astro.redirect("/404");
+}
+
+const { Content } = await render(entry);
+const childEntries = allEntries.filter(
+  (e) =>
+    e.id.startsWith(`${hub}/`) &&
+    e.id !== entry.id &&
+    e.data.pageType !== "authority"
+);
+const knowledge = childEntries.filter((e) => e.data.pageType === "knowledge");
+const answers = childEntries.filter((e) => e.data.pageType === "answer");
+
+function childHref(e: (typeof childEntries)[0]) {
+  const slug = e.id.split("/").pop()!.replace(/\.md$/, "");
+  return `${hubPath(locale, hub!)}${slug}/`;
+}
+---
+
+<AKALayout
+  title={entry.data.title}
+  description={entry.data.metaDescription}
+  canonical={entry.data.canonical}
+  pageType="authority"
+  hubSlug={hub!}
+  hubTitle={hubMeta.title}
+>
+  <Content />
+
+  {(knowledge.length > 0 || answers.length > 0) && (
+    <section class="mt-16 border-t border-black/10 pt-12 not-prose">
+      {knowledge.length > 0 && (
+        <div class="mb-10">
+          <h2 class="font-display text-xl uppercase">Knowledge Guides</h2>
+          <ul class="mt-4 grid gap-2 sm:grid-cols-2">
+            {knowledge.map((k) => (
+              <li>
+                <a class="text-sm font-bold text-mario-gold hover:underline" href={childHref(k)}>
+                  {k.data.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {answers.length > 0 && (
+        <div>
+          <h2 class="font-display text-xl uppercase">Common Questions</h2>
+          <ul class="mt-4 grid gap-2 sm:grid-cols-2">
+            {answers.map((a) => (
+              <li>
+                <a class="text-sm font-bold text-mario-gold hover:underline" href={childHref(a)}>
+                  {a.data.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+  )}
+</AKALayout>

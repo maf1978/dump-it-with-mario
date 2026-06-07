@@ -1,0 +1,84 @@
+---
+import { site } from "../../data/site";
+import SectionHeading from "../ui/SectionHeading.astro";
+import ProcessIcon from "../icons/ProcessIcon.astro";
+import TrustBadgeIcon from "../icons/TrustBadgeIcon.astro";
+import { getTranslations } from "../../i18n/utils";
+
+interface Props {
+  showAside?: boolean;
+}
+
+const locale = Astro.locals.locale ?? "en";
+const t = getTranslations(locale);
+const { showAside = true } = Astro.props;
+---
+
+<section id="process" class="bg-mario-paper">
+  <div class="mx-auto grid max-w-7xl gap-0 lg:grid-cols-[1fr_1.1fr]">
+    <div class="px-5 py-14 lg:px-12">
+      <SectionHeading
+        heading={t.process.heading}
+        subheading={t.process.subheading}
+      />
+      <div class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          t.process.steps.map((step, index) => (
+            <article class="text-center sm:text-left">
+              <div class="mx-auto mb-5 grid h-16 w-16 place-items-center rounded-full bg-mario-yellow sm:mx-0">
+                <ProcessIcon step={index} />
+              </div>
+              <p class="text-xs font-black uppercase tracking-[.16em] text-mario-gold">
+                {String(index + 1).padStart(2, "0")}
+              </p>
+              <h3 class="mt-1 font-black uppercase">{step.title}</h3>
+              <p class="mt-2 text-sm leading-6 text-black/72">{step.description}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+
+    {
+      showAside && (
+        <aside id="local" class="bg-mario-black px-5 py-14 text-white lg:px-12">
+          <h2 class="font-display text-4xl uppercase display-tight">
+            {t.process.asideHeading} <span class="text-mario-yellow">{t.process.asideHighlight}</span>
+          </h2>
+          <p class="mt-5 max-w-2xl text-lg leading-8 text-white/78">
+            {t.process.asideBody}
+          </p>
+          <div class="mt-8 grid gap-4 sm:grid-cols-2">
+            <div class="flex items-start gap-4 border border-white/10 bg-white/[.04] p-5">
+              <TrustBadgeIcon type="donate" class="mt-1 h-9 w-9 shrink-0" />
+              <div>
+                <p class="text-sm font-black uppercase">{t.process.donate}</p>
+                <p class="mt-2 text-sm leading-6 text-white/70">{t.process.donateText}</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 border border-white/10 bg-white/[.04] p-5">
+              <TrustBadgeIcon type="recycle" class="mt-1 h-9 w-9 shrink-0" />
+              <div>
+                <p class="text-sm font-black uppercase">{t.process.recycle}</p>
+                <p class="mt-2 text-sm leading-6 text-white/70">{t.process.recycleText}</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 flex items-center gap-4 border border-white/10 bg-white/[.04] p-5">
+            <TrustBadgeIcon type="google" class="h-9 w-9 shrink-0" />
+            <div>
+              <div class="flex items-center gap-1 text-mario-yellow" aria-hidden="true">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span class="text-white/35">★</span>
+              </div>
+              <p class="mt-1 text-sm font-black uppercase">
+                {site.reviews.rating} {t.process.googleRating}
+              </p>
+              <p class="mt-1 text-sm text-white/65">{t.process.reviewsPending}</p>
+            </div>
+          </div>
+        </aside>
+      )
+    }
+  </div>
+</section>

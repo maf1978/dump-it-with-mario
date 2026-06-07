@@ -1,0 +1,62 @@
+---
+interface Props {
+  eyebrow?: string;
+  title: string;
+  highlight?: string;
+  description?: string;
+  variant?: "dark" | "image";
+  backgroundImage?: string;
+}
+
+const {
+  eyebrow,
+  title,
+  highlight,
+  description,
+  variant = "dark",
+  backgroundImage = "/mario-truck-hero.png",
+} = Astro.props;
+
+const sectionClass =
+  variant === "image"
+    ? "hero-page min-h-[380px] bg-mario-black text-white"
+    : "border-b border-white/10 bg-mario-black text-white";
+
+const heroStyle =
+  variant === "image"
+    ? `--hero-image: url("${backgroundImage}")`
+    : undefined;
+---
+
+<section class={sectionClass} style={heroStyle}>
+  <div class={`mx-auto flex max-w-7xl items-center px-5 py-16 lg:px-8 ${variant === "image" ? "min-h-[380px]" : ""}`}>
+    <div class="max-w-3xl">
+      {
+        eyebrow && (
+          <p class="mb-4 inline-flex rounded-sm border border-mario-yellow/70 px-3 py-1 text-xs font-black uppercase tracking-[.22em] text-mario-yellow">
+            {eyebrow}
+          </p>
+        )
+      }
+      <h1 class="display-tight font-display text-5xl uppercase sm:text-6xl lg:text-7xl">
+        {title}
+        {
+          highlight && (
+            <>
+              <br />
+              <span class="text-mario-yellow">{highlight}</span>
+            </>
+          )
+        }
+      </h1>
+      {
+        description && (
+          <p class="mt-6 max-w-2xl text-lg font-semibold text-white/85">{description}</p>
+        )
+      }
+      <div class="mt-8">
+        <slot />
+      </div>
+    </div>
+  </div>
+</section>

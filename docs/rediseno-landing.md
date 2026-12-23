@@ -10,7 +10,7 @@ Desde el 2026-12-23 es la página de inicio del sitio (`/`).
   a `dist/index.html`, así que se sirve en `/`.
 - La página de inicio anterior (en inglés) sigue en `src/pages/inicio-anterior.astro` y se sirve en
   `/inicio-anterior/`, con `noindex` y fuera del sitemap.
-- La etiqueta git `inicio-anterior` marca el estado del sitio antes del cambio.
+- La rama `inicio-anterior` guarda el sitio tal como estaba antes del cambio.
 - `astro.config.mjs` agrega `/` al sitemap a mano (`customPages`), porque el sitemap no ve los archivos de `public/`.
 - Las demás páginas (inglés y `/es/`) no cambian.
 

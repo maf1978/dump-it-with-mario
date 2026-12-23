@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dump It With Mario | Remoción de basura y escombros en Hialeah, FL</title>
+<meta name="claude:search" content="Landing page for a junk and debris removal company in Hialeah, Florida. Scroll-driven sections with a night dump truck photo, a volume calculator, a service configurator and FAQs. Yellow, black and reflective red design.">
 <meta name="description" content="Dump It With Mario: remoción de basura, muebles, electrodomésticos, escombros de obra, jardín, remolque y limpiezas de herencia en Hialeah y Miami-Dade. Precio antes de cargar. (786) 521-2324.">
 <meta name="theme-color" content="#0B0C0E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -711,11 +712,12 @@ const FAQ=[
 /* ============ PREFERENCIA DE MOVIMIENTO ============ */
 const raiz=document.documentElement;
 const mq=matchMedia('(prefers-reduced-motion: reduce)');
-let rm=localStorage.getItem('dm-mov')?localStorage.getItem('dm-mov')==='reducido':mq.matches;
+let guardado=null;try{guardado=localStorage.getItem('dm-mov');}catch(e){}
+let rm=guardado?guardado==='reducido':mq.matches;
 const btnMov=document.getElementById('btnMov');
 function aplicarMov(){raiz.classList.toggle('rm',rm);btnMov.setAttribute('aria-pressed',String(rm));}
 aplicarMov();
-btnMov.addEventListener('click',()=>{rm=!rm;localStorage.setItem('dm-mov',rm?'reducido':'normal');aplicarMov();medir();});
+btnMov.addEventListener('click',()=>{rm=!rm;try{localStorage.setItem('dm-mov',rm?'reducido':'normal');}catch(e){}aplicarMov();medir();});
 
 /* ============ UTILIDADES ============ */
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));

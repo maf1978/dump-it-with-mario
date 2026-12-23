@@ -173,34 +173,40 @@ section{position:relative}
   .detalle-nota{display:none}
 }
 
-/* ---------- 4 por dentro ---------- */
+/* ---------- 4 estimado por foto ---------- */
 #dentro{height:420vh}
-.dentro-cab{position:absolute;left:var(--pad);top:96px;z-index:2;max-width:520px;will-change:transform,opacity}
-.dentro-cab p{margin-top:12px;color:var(--claro-sobre-oscuro);max-width:40ch}
-.etiquetas{position:absolute;inset:0;z-index:3;pointer-events:none}
-.etq{position:absolute;left:0;top:0;display:flex;align-items:center;gap:10px;opacity:0;transition:opacity .35s;will-change:transform}
-.etq .tx{opacity:0;transform:translateX(-8px);transition:opacity .35s,transform .35s var(--ease)}
-.etq.activo .tx{opacity:1;transform:none}
-.etq .pt{transition:transform .3s var(--ease),background .3s}
-.etq:not(.activo) .pt{background:rgba(243,239,228,.9);transform:scale(.8)}
-.etq.activo .pt{transform:scale(1.15)}
-.etq .pt{flex:none;width:30px;height:30px;border-radius:50%;background:var(--amarillo);color:var(--negro);font-weight:800;font-size:14px;display:grid;place-items:center;box-shadow:0 0 0 6px rgba(246,183,25,.22)}
-.etq .tx{width:250px;padding:8px 12px 9px 14px;border-left:2px solid var(--amarillo);background:rgba(11,12,14,.82);border-radius:0 6px 6px 0}
-.etq .tx b{display:block;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:28px;line-height:1}
-.etq .tx span{display:block;font-size:14px;color:var(--claro-sobre-oscuro);margin-top:4px;line-height:1.35}
-.etq.izq{flex-direction:row-reverse}
-.etq.izq .tx{padding:8px 14px 9px 12px;border-left:0;border-right:2px solid var(--amarillo);border-radius:6px 0 0 6px;text-align:right}
-.dentro-lista{display:none}
-.dentro-aviso{position:absolute;left:var(--pad);bottom:24px;z-index:2;font-size:13px;color:var(--claro-sobre-oscuro)}
-@media (max-width:980px){
-  .etq .tx{display:none}
-  .dentro-lista{display:grid;position:absolute;left:var(--pad);right:var(--pad);bottom:44px;z-index:2;list-style:none;grid-template-columns:1fr 1fr;gap:10px 14px;counter-reset:p}
-  .dentro-lista li{font-size:13px;line-height:1.3;color:var(--claro-sobre-oscuro);display:flex;gap:8px;opacity:.45;transition:opacity .3s}
-  .dentro-lista li.activo{opacity:1}
-  .dentro-lista li b{color:var(--papel);display:block;font-size:14px}
-  .dentro-lista li::before{counter-increment:p;content:counter(p);flex:none;width:22px;height:22px;border-radius:50%;background:var(--amarillo);color:var(--negro);font-weight:800;font-size:12px;display:grid;place-items:center}
-  .dentro-cab{top:84px}
-  .dentro-aviso{bottom:12px;font-size:11px}
+#dentro .sticky{display:flex;align-items:center}
+.foto-wrap{width:100%;max-width:var(--max);margin:0 auto;padding:80px var(--pad) 30px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.foto-texto .titular-m{margin:10px 0 20px;font-size:clamp(36px,3.8vw,60px)}
+.foto-pasos{list-style:none;counter-reset:f;display:grid;gap:14px;margin-bottom:26px}
+.foto-pasos li{counter-increment:f;display:grid;grid-template-columns:34px 1fr;gap:12px;color:var(--claro-sobre-oscuro);font-size:17px}
+.foto-pasos li::before{content:counter(f);width:30px;height:30px;border-radius:50%;background:var(--amarillo);color:var(--negro);font-weight:800;display:grid;place-items:center;font-size:14px}
+.foto-pasos b{color:var(--papel)}
+.visor-titulo{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo);margin-bottom:12px}
+.visor{position:relative;aspect-ratio:903/501;border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 50% 60%,#2a2c31,#121418 70%);box-shadow:0 0 0 1px var(--linea-oscura)}
+.visor-escena{position:absolute;inset:6% 5%;transform-origin:0 0;will-change:transform}
+.visor-escena img{width:100%;height:100%;object-fit:contain;display:block}
+.fp{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:rgba(243,239,228,.92);color:var(--negro);font-weight:800;font-size:13px;display:grid;place-items:center;opacity:0;transition:opacity .3s,background .3s,box-shadow .3s}
+.fp.on{opacity:1}
+.fp.activo{background:var(--amarillo);box-shadow:0 0 0 8px rgba(246,183,25,.25)}
+.esq{position:absolute;width:34px;height:34px;border:3px solid var(--amarillo);pointer-events:none}
+.e1{top:14px;left:14px;border-right:0;border-bottom:0}.e2{top:14px;right:14px;border-left:0;border-bottom:0}
+.e3{bottom:14px;left:14px;border-right:0;border-top:0}.e4{bottom:14px;right:14px;border-left:0;border-top:0}
+.escaneo{position:absolute;left:0;right:0;top:0;height:3px;background:var(--amarillo);box-shadow:0 0 24px 6px rgba(246,183,25,.45);opacity:0;will-change:transform,opacity}
+.fcards{position:relative;min-height:84px;margin-top:16px}
+.fcard{position:absolute;inset:0 auto auto 0;display:flex;gap:14px;align-items:flex-start;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .35s var(--ease)}
+.fcard.activo{opacity:1;transform:none}
+.fcard .fn{flex:none;width:34px;height:34px;border-radius:50%;background:var(--amarillo);color:var(--negro);font-weight:800;display:grid;place-items:center}
+.fcard b{display:block;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1}
+.fcard span{display:block;color:var(--claro-sobre-oscuro);margin-top:4px}
+@media (max-width:900px){
+  .foto-wrap{grid-template-columns:1fr;padding:64px var(--pad) 12px;gap:12px}
+  .foto-texto .titular-m{font-size:30px;margin:4px 0 10px}
+  .foto-pasos{gap:8px;margin-bottom:14px}.foto-pasos li{font-size:14px;grid-template-columns:28px 1fr;gap:8px}
+  .foto-pasos li::before{width:24px;height:24px;font-size:12px}
+  .foto-texto .boton{min-height:46px;width:100%}
+  .visor-titulo{margin-bottom:8px}
+  .fcard b{font-size:22px}.fcard span{font-size:13px}.fcards{min-height:64px;margin-top:10px}.visor-titulo{font-size:11px}
 }
 
 /* ---------- 5 escala ---------- */
@@ -399,6 +405,8 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .rm .factores li::before{transform:none}
 .rm .sil{transform:none!important}
 .rm .fila{opacity:1}
+.rm .fp{opacity:1}
+.rm .fcards{min-height:0}.rm .fcard{position:relative;opacity:1;transform:none;margin-bottom:10px}
 .rm .faro{opacity:.9}
 .rm .hero-pila{opacity:1}
 .rm .hero-luz{display:none}
@@ -439,13 +447,13 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
         <span class="linea amar" aria-hidden="true"><span class="l" style="--i:3">su basura.</span></span>
       </h1>
       <p class="entrada">Muebles, electrodomésticos, escombros de obra y jardín. Un equipo local de Hialeah que le dice el precio antes de cargar.</p>
-      <div class="hero-datos"><span>Mismo día cuando hay ruta</span><span>Precio antes de cargar</span><span>6 ciudades de Miami-Dade</span></div>
+      <div class="hero-datos"><span>Estimado por foto en minutos</span><span>Mismo día cuando hay ruta</span><span>Precio antes de cargar</span></div>
       <div class="hero-botones">
         <a class="boton boton-amarillo" href="tel:+17865212324">Llamar al (786) 521-2324</a>
-        <a class="boton boton-borde" href="#demo">Ver cómo funciona</a>
+        <a class="boton boton-borde" href="sms:+17865212324">Enviar una foto para el estimado</a>
       </div>
     </div>
-    <div class="hero-pie" aria-hidden="true"><i></i>Baje para ver el camión trabajar</div>
+    <div class="hero-pie" aria-hidden="true"><i></i>Baje para ver cómo funciona</div>
   </div>
 </section>
 
@@ -492,28 +500,27 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 <!-- 4 POR DENTRO -->
 <section id="dentro" class="oscuro" aria-labelledby="t-dentro">
   <div class="sticky">
-    <div class="dentro-cab capa">
-      <p class="antetitulo">Por dentro</p>
-      <h2 id="t-dentro" class="titular-m">Las piezas del trabajo pesado.</h2>
-      <p>Un recorrido por el camión de volteo, pieza por pieza, y para qué sirve cada una en su recogida.</p>
+    <div class="foto-wrap capa">
+      <div class="foto-texto">
+        <p class="antetitulo">Estimado por foto</p>
+        <h2 id="t-dentro" class="titular-m">Envíenos una foto. Le damos el estimado en minutos.</h2>
+        <ol class="foto-pasos">
+          <li><span><b>Tome una foto</b> de la pila, de los artículos pesados y de las escaleras.</span></li>
+          <li><span><b>Envíela por texto</b> al (786) 521-2324.</span></li>
+          <li><span><b>Reciba su estimado</b> en minutos, y el precio se confirma en sitio antes de cargar.</span></li>
+        </ol>
+        <a class="boton boton-amarillo" href="sms:+17865212324">Enviar una foto por texto</a>
+      </div>
+      <div class="visor-col">
+        <p class="visor-titulo">Esto es lo que miramos en su foto</p>
+        <div class="visor" aria-hidden="true">
+          <div class="visor-escena" id="visorEscena"><img id="visorImg" alt=""><span class="fp" data-i="0" style="left:20%;top:40%">1</span><span class="fp" data-i="1" style="left:45%;top:26%">2</span><span class="fp" data-i="2" style="left:48%;top:72%">3</span><span class="fp" data-i="3" style="left:62%;top:60%">4</span><span class="fp" data-i="4" style="left:82%;top:52%">5</span><span class="fp" data-i="5" style="left:27%;top:84%">6</span></div>
+          <i class="esq e1"></i><i class="esq e2"></i><i class="esq e3"></i><i class="esq e4"></i>
+          <div class="escaneo" id="escaneo"></div>
+        </div>
+        <div class="fcards" id="fcards"><div class="fcard" data-i="0"><span class="fn">1</span><div><b>Sofá</b><span>Un artículo grande: ocupa volumen y se carga entre dos.</span></div></div><div class="fcard" data-i="1"><span class="fn">2</span><div><b>Colchón</b><span>Se cotiza por el espacio que ocupa en el camión.</span></div></div><div class="fcard" data-i="2"><span class="fn">3</span><div><b>Bolsas</b><span>Suman al volumen total de la carga.</span></div></div><div class="fcard" data-i="3"><span class="fn">4</span><div><b>Cartón</b><span>Va a reciclaje cuando se puede.</span></div></div><div class="fcard" data-i="4"><span class="fn">5</span><div><b>Silla de madera</b><span>Lo que sirve va a donación cuando es posible.</span></div></div><div class="fcard" data-i="5"><span class="fn">6</span><div><b>Restos de madera</b><span>Las cargas mixtas se cotizan por el volumen total.</span></div></div></div>
+      </div>
     </div>
-    <div class="etiquetas" aria-hidden="true">
-      <div class="etq" data-p="0"><span class="pt">1</span><span class="tx"><b>Cabina</b><span>Trae al equipo y sus herramientas desde Hialeah.</span></span></div>
-      <div class="etq" data-p="1"><span class="pt">2</span><span class="tx"><b>Faros</b><span>Iluminan la ruta en recogidas temprano o al atardecer.</span></span></div>
-      <div class="etq" data-p="2"><span class="pt">3</span><span class="tx"><b>Caja de volteo</b><span>Aquí va la carga: muebles, escombros, ramas.</span></span></div>
-      <div class="etq" data-p="3"><span class="pt">4</span><span class="tx"><b>Brazo de la lona</b><span>Extiende la lona que cubre la carga en el camino.</span></span></div>
-      <div class="etq" data-p="4"><span class="pt">5</span><span class="tx"><b>Cinta reflectora</b><span>Hace visible el camión de noche.</span></span></div>
-      <div class="etq" data-p="5"><span class="pt">6</span><span class="tx"><b>Ruedas traseras dobles</b><span>Reparten el peso de la caja llena.</span></span></div>
-    </div>
-    <ol class="dentro-lista capa">
-      <li><span><b>Cabina</b>Trae al equipo y sus herramientas desde Hialeah.</span></li>
-      <li><span><b>Faros</b>Iluminan la ruta en recogidas temprano o al atardecer.</span></li>
-      <li><span><b>Caja de volteo</b>Aquí va la carga: muebles, escombros, ramas.</span></li>
-      <li><span><b>Brazo de la lona</b>Extiende la lona que cubre la carga en el camino.</span></li>
-      <li><span><b>Cinta reflectora</b>Hace visible el camión de noche.</span></li>
-      <li><span><b>Ruedas traseras dobles</b>Reparten el peso de la caja llena.</span></li>
-    </ol>
-    <p class="dentro-aviso capa">Imagen ilustrativa, no es una foto del camión de Mario.</p>
   </div>
 </section>
 
@@ -539,7 +546,7 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
       <p style="max-width:34ch;font-weight:500">Cinco pasos. Usted solo hace el primero.</p>
     </div>
     <div class="proc-pista capa" id="pista">
-      <article class="proc-tarjeta"><div class="n">1</div><h3>Llame o reserve</h3><p>Cuéntenos qué hay que sacar. Las fotos de la pila, de los artículos pesados y de las escaleras ayudan a cotizar más rápido.</p><span class="dato">L–V 7 a. m.–7 p. m. · Sáb 8 a. m.–5 p. m. · Dom con cita</span></article>
+      <article class="proc-tarjeta"><div class="n">1</div><h3>Llame o reserve</h3><p>Cuéntenos qué hay que sacar, o envíenos una foto por texto y le damos el estimado en minutos.</p><span class="dato">L–V 7 a. m.–7 p. m. · Sáb 8 a. m.–5 p. m. · Dom con cita</span></article>
       <article class="proc-tarjeta"><div class="n">2</div><h3>Confirmamos</h3><p>Volumen, acceso y horario. El mismo día depende de la ruta, así que llamar temprano ayuda.</p><span class="dato">Mismo día o día siguiente cuando hay ruta</span></article>
       <article class="proc-tarjeta"><div class="n">3</div><h3>Precio antes de cargar</h3><p>El equipo evalúa la carga en sitio y le dice el número. Sin cargos sorpresa en la acera.</p><span class="dato">Se paga al terminar</span></article>
       <article class="proc-tarjeta"><div class="n">4</div><h3>Cargamos y barremos</h3><p>Las cargas mixtas son comunes. Clasificamos en sitio cuando hace falta y cotizamos por el volumen total.</p><span class="dato">Muebles + bolsas + jardín en un viaje</span></article>
@@ -703,7 +710,7 @@ const CIUDADES=[
 ];
 const BASE={lat:25.8652,lng:-80.324};
 const FAQ=[
- ["¿Cuánto cuesta?","La mayoría de los trabajos en Miami-Dade van de $150 a $600+ según el tamaño de la carga. Un artículo pesado suelto, como una nevera o un sofá grande, suele costar de $75 a $150. El precio se confirma en sitio antes de cargar."],
+ ["¿Cuánto cuesta?","La mayoría de los trabajos en Miami-Dade van de $150 a $600+ según el tamaño de la carga. Un artículo pesado suelto, como una nevera o un sofá grande, suele costar de $75 a $150. El precio se confirma en sitio antes de cargar. Envíenos una foto por texto y le damos el estimado en minutos."],
  ["¿Recogen el mismo día?","Muchas veces sí, o al día siguiente, desde Hialeah hacia Miami, Miami Gardens, Doral, Miami Lakes y Opa-locka. Depende de la ruta, así que conviene llamar temprano."],
  ["¿Qué no recogen?","Materiales peligrosos: pintura, químicos y asbesto. Muebles, electrodomésticos, desechos de jardín y escombros de obra sí. Pregunte por artículos específicos al reservar."],
  ["¿Remolque o servicio completo?","El servicio completo es más rápido e incluye la carga. El remolque sirve para proyectos más pequeños o flexibles: usted carga y nosotros transportamos."],
@@ -897,7 +904,6 @@ conf();
 // La foto se voltea en horizontal para que el camión mire a la derecha.
 // Coordenadas de imagen (0–1, y hacia abajo) ya volteadas.
 const FARO1=[1-.22,.505],FARO2=[1-.37,.505];
-const PUNTOS=[[1-.39,.40],[1-.30,.505],[1-.74,.40],[1-.65,.45],[1-.70,.493],[1-.815,.565]];
 let T=null;
 try{
   const THREE=await import('three');
@@ -945,7 +951,9 @@ function crearFoto(THREE){
 }
 
 /* ============ BUCLE ============ */
-const etqs=[...document.querySelectorAll('.etq')],listaDentro=[...document.querySelectorAll('.dentro-lista li')];
+const escObj={x:0,y:0,z:1};const fps=[...document.querySelectorAll('.fp')],fcards=[...document.querySelectorAll('.fcard')];
+const FOCOS=[[20,40],[45,26],[48,72],[62,60],[82,52],[27,84]];
+$('#visorImg').src=$('#demoPila').src;
 const pasos=[...document.querySelectorAll('.demo-paso')],rieles=[...document.querySelectorAll('.demo-riel b')];
 const mascaras=[...document.querySelectorAll('#detalle .m')],factores=[...document.querySelectorAll('.factores li')];
 const faros=[...document.querySelectorAll('.faro')];const pista=$('#pista'),camionito=$('#camionito'),progresoEl=$('.progreso'),cabecera=$('.cabecera');
@@ -965,12 +973,7 @@ function vistaSeccion(id,p){
   const m=movil();
   const V={zoom:1,cx:.5,cy:.47,luz:1,niebla:1,oscuro:m?0:1,spot:0,fx:.5,fy:.5,opa:1,activo:-1};
   if(id==='inicio'){V.zoom=m?1:1.12;V.cx=m?.62:.42;V.cy=m?.5:.46;V.luz=.22+(rm?0:.05*Math.sin(performance.now()/700));V.cy+=p*.04;}
-  else if(id==='dentro'){
-    const n=PUNTOS.length;const t=clamp((p-.16)/.78);const k=Math.min(n-1,Math.floor(t*n));
-    V.oscuro=0;V.niebla=.6;V.luz=.7;
-    if(p<.16){V.zoom=m?1:1.05;V.cx=.5;V.cy=m?.5:.47;}
-    else{const z=m?1.5:1.75;const[hx,hy]=PUNTOS[k];const off=m?0:.13;const[sx]=tamVista(z);V.zoom=z;V.cx=hx-off*sx;V.cy=hy+(m?.08:0);V.spot=1;V.fx=hx;V.fy=hy;V.activo=k;}
-  }else V.opa=0;
+  else V.opa=0;
   const[c1,c2]=centrar(V.cx,V.cy,V.zoom);V.cx=c1;V.cy=c2;
   return V;
 }
@@ -988,13 +991,6 @@ function actualizarFoto(dt,act,prog){
   const U=S.U;U.uZoom.value=v.zoom;U.uCenter.value.set(v.cx,v.cy);U.uMouse.value.set(-S.mx,-S.my);U.uTime.value=rm?0:S.tiempo;
   U.uLuz.value=v.luz;U.uNiebla.value=v.niebla;U.uOscuro.value=v.oscuro;U.uSpot.value=v.spot;U.uFoco.value.set(v.fx,v.fy);
   S.renderer.render(S.scene,S.camera);
-  // puntos de "por dentro"
-  if(act==='dentro'){
-    const[sx,sy]=tamVista(v.zoom);const mostrar=prog.dentro>.1;
-    PUNTOS.forEach(([x,y],i)=>{const px=((x-v.cx)/sx+.5)*ancho,py=((y-v.cy)/sy+.5)*alto;const el=etqs[i];
-      el.style.transform=`translate(${(px-15).toFixed(1)}px,${(py-15).toFixed(1)}px)`;el.style.opacity=mostrar?1:0;el.classList.toggle('activo',i===V.activo);
-      if(listaDentro[i])listaDentro[i].classList.toggle('activo',i===V.activo);});
-  }else etqs.forEach(e=>e.style.opacity=0);
 }
 let ultimo=performance.now();
 function cuadro(ahora){
@@ -1008,7 +1004,7 @@ function cuadro(ahora){
   if(rm){prog.demo=act==='demo'?.5:prog.demo;prog.detalle=act==='detalle'?1:prog.detalle;prog.dentro=act==='dentro'?.7:prog.dentro;prog.cierre=1;}
   // escritura
   progresoEl.style.transform=`scaleX(${(scrollY/Math.max(1,maxScroll())).toFixed(4)})`;
-  cabecera.classList.toggle('solida',act!=='inicio'&&act!=='dentro'&&act!=='cierre');
+  cabecera.classList.toggle('solida',act!=='inicio'&&act!=='cierre');
   // 1 hero
   const h=$('#inicio .hero-texto');const ph=clamp(-rects.inicio.top/alto);h.style.transform=(rm||movil())?'':`translate3d(0,${-ph*90}px,0)`;h.style.opacity=rm?1:(1-ph*1.4).toFixed(3);
   // 2 demo
@@ -1032,8 +1028,19 @@ function cuadro(ahora){
   if(!rm){mascaras.forEach((m,i)=>{const t=ease(clamp((pd-.04-i*.08)/.22));m.style.clipPath=`inset(0 0 ${(1-t)*100}% 0)`;m.style.transform=`translate3d(0,${(1-t)*30}px,0)`;});
   factores.forEach((f,i)=>f.style.setProperty('--s',ease(clamp((pd-.35-i*.09)/.15)).toFixed(3)));
   const fc=$('#fotoCompuerta');const tf=ease(clamp(pd*1.5));fc.style.filter=`blur(${((1-tf)*16).toFixed(2)}px) saturate(${(.6+tf*.4).toFixed(2)})`;fc.style.transform=`scale(${(1.32-tf*.32).toFixed(3)})`;}
-  // 4 dentro: el título cede espacio a las etiquetas
-  const eD=rm?0:sstep(.1,.2,prog.dentro);const dc=$('.dentro-cab');dc.style.opacity=(1-eD).toFixed(3);dc.style.transform=`translate3d(0,${-eD*40}px,0)`;
+  // 4 estimado por foto: escaneo y recorrido por la pila
+  if(rects.dentro.top<alto&&rects.dentro.bottom>0){
+    const pf=prog.dentro, esc=$('#visorEscena'), sc=$('#escaneo');
+    const tEsc=clamp((pf-.02)/.14);sc.style.opacity=rm?0:(tEsc>0&&tEsc<1?1:0);sc.style.transform=`translateY(${(tEsc*($('.visor').clientHeight-3)).toFixed(1)}px)`;
+    const n=FOCOS.length,t=clamp((pf-.18)/.76),k=pf<.18?-1:Math.min(n-1,Math.floor(t*n));
+    fps.forEach((f,i)=>{f.classList.toggle('on',rm||(pf>.12&&(k<0||i===k)));f.classList.toggle('activo',i===k);});
+    fcards.forEach((c,i)=>c.classList.toggle('activo',rm||i===Math.max(0,k)));
+    if(!rm){const z=k<0?1:1.9;const[fx,fy]=k<0?[50,50]:FOCOS[k];const W=esc.clientWidth,H=esc.clientHeight;
+      const tx=W/2-fx/100*W*z,ty=H/2-fy/100*H*z;const lim=(v,mn)=>Math.min(0,Math.max(mn,v));
+      const X=k<0?0:lim(tx,W-W*z),Y=k<0?0:lim(ty,H-H*z);
+      escObj.x=lerp(escObj.x,X,.12);escObj.y=lerp(escObj.y,Y,.12);escObj.z=lerp(escObj.z,z,.12);
+      esc.style.transform=`translate3d(${escObj.x.toFixed(1)}px,${escObj.y.toFixed(1)}px,0) scale(${escObj.z.toFixed(3)})`;}
+  }
   // 5 escala
   const pe=prog.escala;
   sils.forEach((s,i)=>{const t=rm?1:ease(clamp((pe-.05-i*.09)/.18));s.style.transform=`scaleY(${t.toFixed(3)})`;rots[i].setAttribute('opacity',(rm?1:clamp((pe-.12-i*.09)/.1)).toFixed(2));});

@@ -21,7 +21,8 @@ Rediseño visual de la página de inicio de Dump It With Mario. Se mantiene el c
 - 2026-12-23: versión 1 con camión 3D en código.
 - 2026-12-23: versión 2 con fotos de Nano Banana.
 - 2026-12-23: versión 3, el camión 3D se reemplaza por la foto del camión de noche.
-- 2026-12-23: galería con fotos para electrodomésticos, escombros, jardín y remolque.
+- 2026-12-23: galería completa con fotos de los seis servicios.
 
 ## Pendiente
-- Fotos de la galería para muebles y limpieza de herencias (prompts 4 y 9). Hoy muebles usa la foto de la pila y herencias una ilustración.
+- Decidir si la página reemplaza la página de inicio actual o vive en /rediseno/.
+- Conectar el repo a un hosting (por ejemplo Netlify) para tener vistas previas por rama.

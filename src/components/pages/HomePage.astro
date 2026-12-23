@@ -11,9 +11,10 @@ import { getTranslations, hubPath } from "../../i18n/utils";
 const locale = Astro.locals.locale ?? "en";
 const t = getTranslations(locale);
 const hub = "junk-removal-miami-dade";
+const { noindex = false } = Astro.props;
 ---
 
-<BaseLayout title={t.home.title} description={t.home.description}>
+<BaseLayout title={t.home.title} description={t.home.description} noindex={noindex}>
   <Hero
     eyebrow={t.home.eyebrow}
     headline={t.home.headline}

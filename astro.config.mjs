@@ -8,7 +8,15 @@ export default defineConfig({
   devToolbar: {
     enabled: false,
   },
-  integrations: [tailwind(), sitemap()],
+  integrations: [
+    tailwind(),
+    sitemap({
+      // La página de inicio es public/index.html (el rediseño), que el sitemap no ve sola.
+      customPages: ["https://dumpitwithmario.com/"],
+      // La página de inicio anterior queda guardada, pero fuera del sitemap.
+      filter: (page) => !page.includes("/inicio-anterior/"),
+    }),
+  ],
   vite: {
     ssr: {
       external: ["aria-query", "axobject-query"],

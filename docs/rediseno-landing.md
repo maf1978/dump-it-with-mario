@@ -36,6 +36,10 @@ Desde el 2026-12-23 es la página de inicio del sitio (`/`).
 - 2026-12-23: la sección del camión se cambia por "Envíenos una foto, le damos el estimado en minutos".
 - 2026-12-23: pasa a ser la página de inicio en `master`.
 
+## Publicación
+- El sitio se sirve desde un Worker de Cloudflare (junk.hawkguru.com), no desde Netlify. `netlify.toml` es de antes.
+- 2026-12-23: GitHub no mostró ninguna compilación de Cloudflare para los commits de master, y junk.hawkguru.com seguía
+  sirviendo una compilación vieja. Hay que revisar en Cloudflare que el Worker esté conectado a este repo y a la rama `master`.
+
 ## Notas
-- `package-lock.json` no está al día con `package.json` (le falta typescript), así que `npm ci` falla;
-  `npm install` y `npm run build` sí funcionan.
+- 2026-12-23: se actualizó `package-lock.json` (le faltaba typescript), así que `npm ci` ya funciona.
